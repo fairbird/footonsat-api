@@ -2249,6 +2249,30 @@
             "date": "2026-11-30"
         },
         {
+            "channel": "RAI Sport 📺",
+            "sat": "Eutelsat 5 West B 5.0°w",
+            "freq": "11179 V 35300 - 2/3",
+            "encry": "FTA (MPEG-4)",
+            "link": "https://www.raiplay.it/dirette",
+            "related_to": " Reggiana vs Ostia Mare "
+        },
+        {
+            "channel": "RAI Sport+ HD 📺",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "11013 H 29900 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "https://www.raiplay.it/dirette",
+            "related_to": " Reggiana vs Ostia Mare "
+        },
+        {
+            "channel": "RAI Sport+ HD 📺",
+            "sat": "Eutelsat 5 West B 5.0°w",
+            "freq": "11179 V 35300 - 2/3",
+            "encry": "Free To Air HD",
+            "link": "https://www.raiplay.it/dirette",
+            "related_to": " Reggiana vs Ostia Mare "
+        },
+        {
             "channel": "Sky Go Italy",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -2865,6 +2889,14 @@
             "sat": "Eutelsat 9B 9.0°e",
             "freq": "12284 H 27500 - 2/3",
             "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Benfica vs Famalicão "
+        },
+        {
+            "channel": "Sport 1 Lithuania HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
             "link": "",
             "related_to": " Benfica vs Famalicão "
         },
