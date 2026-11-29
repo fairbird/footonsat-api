@@ -147,6 +147,14 @@
             "related_to": " Auxerre vs Marseille "
         },
         {
+            "channel": "Setanta Sports 3 Georgia HD",
+            "sat": "°",
+            "freq": "",
+            "encry": "",
+            "link": "",
+            "related_to": " Auxerre vs Marseille "
+        },
+        {
             "channel": "Sport TV3 Portugal HD",
             "sat": "Hispasat 30W-5 30.0°w",
             "freq": "12246 H 27500 - 3/4",
@@ -306,6 +314,14 @@
             "freq": "0000 0",
             "encry": "",
             "link": "https://plus.ligue1.com/home",
+            "related_to": " Toulouse vs Rennes "
+        },
+        {
+            "channel": "Megogo Futbol 4",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
             "related_to": " Toulouse vs Rennes "
         },
         {
@@ -540,6 +556,14 @@
             "freq": "0000 0",
             "encry": "",
             "link": "https://plus.ligue1.com/home",
+            "related_to": " Lyon vs Monaco "
+        },
+        {
+            "channel": "Megogo Futbol 4",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
             "related_to": " Lyon vs Monaco "
         },
         {
@@ -867,6 +891,22 @@
             "date": "2026-12-05"
         },
         {
+            "channel": "beIN Sports MENA 8 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10810 V 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Lille vs Auxerre "
+        },
+        {
+            "channel": "beIN Sports MENA 8 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "11054 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Lille vs Auxerre "
+        },
+        {
             "channel": "Ligue 1+📺",
             "sat": "Download APP 0.0°",
             "freq": "0000 0",
@@ -916,80 +956,6 @@
         },
         {
             "compet": "French Ligue 1 - Week 13",
-            "match": " Lens vs Le Havre ",
-            "flags": {
-                "team1": "france",
-                "team2": "france"
-            },
-            "time": "19:45",
-            "date": "2026-12-05"
-        },
-        {
-            "channel": "Eleven Sports 3 Polska HD",
-            "sat": "Hotbird 13F 13.0°e",
-            "freq": "11488 H 27500 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Lens vs Le Havre "
-        },
-        {
-            "channel": "Ligue 1+ 2📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://plus.ligue1.com/home",
-            "related_to": " Lens vs Le Havre "
-        },
-        {
-            "channel": "Ligue 1+ Multiplex📺",
-            "sat": "Download APP 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://plus.ligue1.com/home",
-            "related_to": " Lens vs Le Havre "
-        },
-        {
-            "channel": "ViaPlay Danmark HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Lens vs Le Havre "
-        },
-        {
-            "channel": "ViaPlay Nederland HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Lens vs Le Havre "
-        },
-        {
-            "channel": "ViaPlay Norge HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Lens vs Le Havre "
-        },
-        {
-            "channel": "ViaPlay Suomi HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Lens vs Le Havre "
-        },
-        {
-            "channel": "ViaPlay Sverige HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Lens vs Le Havre "
-        },
-        {
-            "compet": "French Ligue 1 - Week 13",
             "match": " Paris FC vs Le Mans ",
             "flags": {
                 "team1": "france",
@@ -997,6 +963,22 @@
             },
             "time": "19:45",
             "date": "2026-12-05"
+        },
+        {
+            "channel": "beIN Sports MENA 6 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10810 V 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Paris FC vs Le Mans "
+        },
+        {
+            "channel": "beIN Sports MENA 6 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "11054 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Paris FC vs Le Mans "
         },
         {
             "channel": "Eleven Sports 4 Polska HD",
@@ -1064,80 +1046,6 @@
         },
         {
             "compet": "French Ligue 1 - Week 13",
-            "match": " Strasbourg vs Lorient ",
-            "flags": {
-                "team1": "france",
-                "team2": "france"
-            },
-            "time": "19:45",
-            "date": "2026-12-05"
-        },
-        {
-            "channel": "Ligue 1+ 4📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://plus.ligue1.com/home",
-            "related_to": " Strasbourg vs Lorient "
-        },
-        {
-            "channel": "Ligue 1+ Multiplex📺",
-            "sat": "Download APP 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://plus.ligue1.com/home",
-            "related_to": " Strasbourg vs Lorient "
-        },
-        {
-            "channel": "V Sport Football HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "10809 V 25000 - 3/4",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Strasbourg vs Lorient "
-        },
-        {
-            "channel": "ViaPlay Danmark HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Strasbourg vs Lorient "
-        },
-        {
-            "channel": "ViaPlay Nederland HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Strasbourg vs Lorient "
-        },
-        {
-            "channel": "ViaPlay Norge HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Strasbourg vs Lorient "
-        },
-        {
-            "channel": "ViaPlay Suomi HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Strasbourg vs Lorient "
-        },
-        {
-            "channel": "ViaPlay Sverige HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Strasbourg vs Lorient "
-        },
-        {
-            "compet": "French Ligue 1 - Week 13",
             "match": " Monaco vs Angers ",
             "flags": {
                 "team1": "france",
@@ -1145,6 +1053,22 @@
             },
             "time": "19:45",
             "date": "2026-12-05"
+        },
+        {
+            "channel": "beIN Sports MENA 4 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10810 V 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Monaco vs Angers "
+        },
+        {
+            "channel": "beIN Sports MENA 4 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "11054 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Monaco vs Angers "
         },
         {
             "channel": "Ligue 1+ 3📺",
@@ -1241,6 +1165,186 @@
             "encry": "LiveOnSat.com",
             "link": "",
             "related_to": " Monaco vs Angers "
+        },
+        {
+            "compet": "French Ligue 1 - Week 13",
+            "match": " Strasbourg vs Lorient ",
+            "flags": {
+                "team1": "france",
+                "team2": "france"
+            },
+            "time": "19:45",
+            "date": "2026-12-05"
+        },
+        {
+            "channel": "beIN Sports MENA 5 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10810 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Strasbourg vs Lorient "
+        },
+        {
+            "channel": "beIN Sports MENA 5 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "11013 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Strasbourg vs Lorient "
+        },
+        {
+            "channel": "Ligue 1+ 4📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://plus.ligue1.com/home",
+            "related_to": " Strasbourg vs Lorient "
+        },
+        {
+            "channel": "Ligue 1+ Multiplex📺",
+            "sat": "Download APP 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://plus.ligue1.com/home",
+            "related_to": " Strasbourg vs Lorient "
+        },
+        {
+            "channel": "V Sport Football HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "10809 V 25000 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Strasbourg vs Lorient "
+        },
+        {
+            "channel": "ViaPlay Danmark HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Strasbourg vs Lorient "
+        },
+        {
+            "channel": "ViaPlay Nederland HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Strasbourg vs Lorient "
+        },
+        {
+            "channel": "ViaPlay Norge HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Strasbourg vs Lorient "
+        },
+        {
+            "channel": "ViaPlay Suomi HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Strasbourg vs Lorient "
+        },
+        {
+            "channel": "ViaPlay Sverige HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Strasbourg vs Lorient "
+        },
+        {
+            "compet": "French Ligue 1 - Week 13",
+            "match": " Lens vs Le Havre ",
+            "flags": {
+                "team1": "france",
+                "team2": "france"
+            },
+            "time": "19:45",
+            "date": "2026-12-05"
+        },
+        {
+            "channel": "beIN Sports MENA Xtra 1 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10850 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Lens vs Le Havre "
+        },
+        {
+            "channel": "beIN Sports MENA Xtra 1 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "12604 H 27500 - 2/3",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Lens vs Le Havre "
+        },
+        {
+            "channel": "Eleven Sports 3 Polska HD",
+            "sat": "Hotbird 13F 13.0°e",
+            "freq": "11488 H 27500 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Lens vs Le Havre "
+        },
+        {
+            "channel": "Ligue 1+ 2📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://plus.ligue1.com/home",
+            "related_to": " Lens vs Le Havre "
+        },
+        {
+            "channel": "Ligue 1+ Multiplex📺",
+            "sat": "Download APP 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://plus.ligue1.com/home",
+            "related_to": " Lens vs Le Havre "
+        },
+        {
+            "channel": "ViaPlay Danmark HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Lens vs Le Havre "
+        },
+        {
+            "channel": "ViaPlay Nederland HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Lens vs Le Havre "
+        },
+        {
+            "channel": "ViaPlay Norge HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Lens vs Le Havre "
+        },
+        {
+            "channel": "ViaPlay Suomi HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Lens vs Le Havre "
+        },
+        {
+            "channel": "ViaPlay Sverige HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Lens vs Le Havre "
         },
         {
             "compet": "French Ligue 1 - Week 13",
