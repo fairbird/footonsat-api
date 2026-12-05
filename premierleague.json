@@ -95,7 +95,7 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "",
-            "link": "https://www.beinconnect.com.tr/spor",
+            "link": "https://www.beinconnect.com.tr/spor/",
             "related_to": " Chelsea vs Liverpool "
         },
         {
@@ -435,6 +435,14 @@
             "related_to": " Chelsea vs Liverpool "
         },
         {
+            "channel": "Meraj TV",
+            "sat": "MonacoSat 52.0°e",
+            "freq": "11221 V 27500 - 2/3",
+            "encry": "FTA (MPEG-4)",
+            "link": "",
+            "related_to": " Chelsea vs Liverpool "
+        },
+        {
             "channel": "Monomax Streaming📺",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
@@ -615,6 +623,14 @@
             "sat": "Astra 1N 19.2°e",
             "freq": "12032 H 27500 - 9/10",
             "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Chelsea vs Liverpool "
+        },
+        {
+            "channel": "Solh TV",
+            "sat": "MonacoSat 52.0°e",
+            "freq": "10845 V 27500 - 2/3",
+            "encry": "FTA (MPEG-4)",
             "link": "",
             "related_to": " Chelsea vs Liverpool "
         },
@@ -2129,6 +2145,14 @@
             "related_to": " Bournemouth vs Hull City "
         },
         {
+            "channel": "Setanta Sports Moldova HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Bournemouth vs Hull City "
+        },
+        {
             "channel": "Setanta Sports Qazaqstan HD",
             "sat": "KazSat 3 58.5°e",
             "freq": "12657 V 45000 - 3/4",
@@ -2257,13 +2281,13 @@
             "related_to": " Bournemouth vs Hull City "
         },
         {
-            "compet": "English Premier League - Week 14",
+            "compet": "English Premier League - Week 14 (DELAYED)",
             "match": " Manchester United vs Coventry City ",
             "flags": {
                 "team1": "england",
                 "team2": "england"
             },
-            "time": "15:00",
+            "time": "16:35",
             "date": "2026-12-05"
         },
         {
@@ -2351,7 +2375,7 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "",
-            "link": "https://www.beinconnect.com.tr/spor",
+            "link": "https://www.beinconnect.com.tr/spor/",
             "related_to": " Manchester United vs Coventry City "
         },
         {
@@ -2395,18 +2419,10 @@
             "related_to": " Manchester United vs Coventry City "
         },
         {
-            "channel": "Canal+ Cesko HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Manchester United vs Coventry City "
-        },
-        {
-            "channel": "Canal+ Extra 1 Polska HD",
+            "channel": "Canal+ Extra 3 Polska HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "11278 V 27500 - 5/6",
-            "encry": "HD Conax",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Manchester United vs Coventry City "
         },
@@ -2419,10 +2435,10 @@
             "related_to": " Manchester United vs Coventry City "
         },
         {
-            "channel": "Canal+ Sport Cesko HD 📺",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "11973 V 29900 - 3/4",
-            "encry": "HD Conax",
+            "channel": "Canal+ Sport 5 Czech HD 📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
             "link": "https://livetv.skylink.cz",
             "related_to": " Manchester United vs Coventry City "
         },
@@ -2435,7 +2451,7 @@
             "related_to": " Manchester United vs Coventry City "
         },
         {
-            "channel": "Cytavision Sports 3 HD",
+            "channel": "Cytavision Sports 5 HD",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "",
@@ -2507,26 +2523,42 @@
             "related_to": " Manchester United vs Coventry City "
         },
         {
-            "channel": "Diema Sport 2 HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12137 V 30000 - 5/6",
-            "encry": "HD Conax",
+            "channel": "Diema Sport 3 HD",
+            "sat": "AzerSpace 2 45.0°e",
+            "freq": "12520 V 30000 - 5/6",
+            "encry": "MPEG-4 Irdeto",
             "link": "",
             "related_to": " Manchester United vs Coventry City "
         },
         {
-            "channel": "Diema Sport 2 HD",
+            "channel": "Diema Sport 3 HD",
             "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12156 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "freq": "12463 H 30000 - 5/6",
+            "encry": "HD Bulcrypt",
             "link": "",
             "related_to": " Manchester United vs Coventry City "
         },
         {
-            "channel": "Diema Sport 2 HD",
-            "sat": "Hotbird 13F 13.0°e",
+            "channel": "Diema Sport 3 HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12214 V 30000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Diema Sport 3 HD",
+            "sat": "Hotbird 13G 13.0°e",
             "freq": "12673 V 30000 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Diema Sport 3 HD",
+            "sat": "BulgariaSat 1 1.9°e",
+            "freq": "12207 V 30000 - 2/3",
+            "encry": "HD Bulcrypt",
             "link": "",
             "related_to": " Manchester United vs Coventry City "
         },
@@ -2551,6 +2583,14 @@
             "sat": "Badr 5 26.0°e",
             "freq": "11881 H 27500 - 5/6",
             "encry": "HD BISS",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Meraj TV",
+            "sat": "MonacoSat 52.0°e",
+            "freq": "11221 V 27500 - 2/3",
+            "encry": "FTA (MPEG-4)",
             "link": "",
             "related_to": " Manchester United vs Coventry City "
         },
@@ -2671,6 +2711,78 @@
             "sat": "Astra 4A 5.0°e",
             "freq": "12207 V 30000 - 2/3",
             "encry": "HD Verimatrix",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Solh TV",
+            "sat": "MonacoSat 52.0°e",
+            "freq": "10845 V 27500 - 2/3",
+            "encry": "FTA (MPEG-4)",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 27500 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Intelsat 23 53.0°w",
+            "freq": "4144 R 15650 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Telstar 14R 63.0°w",
+            "freq": "11564 H 03320 - 1/2",
+            "encry": "PowerVu",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 31430 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Manchester United vs Coventry City "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 2/3",
+            "encry": "HD PowerVu",
             "link": "",
             "related_to": " Manchester United vs Coventry City "
         },
@@ -3293,6 +3405,78 @@
             "related_to": " Nottingham Forest vs Brighton H.A. "
         },
         {
+            "channel": "Solh TV",
+            "sat": "MonacoSat 52.0°e",
+            "freq": "10845 V 27500 - 2/3",
+            "encry": "FTA (MPEG-4)",
+            "link": "",
+            "related_to": " Nottingham Forest vs Brighton H.A. "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Nottingham Forest vs Brighton H.A. "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 27500 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Nottingham Forest vs Brighton H.A. "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Nottingham Forest vs Brighton H.A. "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Intelsat 23 53.0°w",
+            "freq": "4144 R 15650 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Nottingham Forest vs Brighton H.A. "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Telstar 14R 63.0°w",
+            "freq": "11564 H 03320 - 1/2",
+            "encry": "PowerVu",
+            "link": "",
+            "related_to": " Nottingham Forest vs Brighton H.A. "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Nottingham Forest vs Brighton H.A. "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 31430 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Nottingham Forest vs Brighton H.A. "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Nottingham Forest vs Brighton H.A. "
+        },
+        {
             "channel": "Spíler 1 TV Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11766 V 28000 - 7/8",
@@ -3799,6 +3983,14 @@
             "related_to": " Brentford vs Manchester City "
         },
         {
+            "channel": "Meraj TV",
+            "sat": "MonacoSat 52.0°e",
+            "freq": "11221 V 27500 - 2/3",
+            "encry": "FTA (MPEG-4)",
+            "link": "",
+            "related_to": " Brentford vs Manchester City "
+        },
+        {
             "channel": "Monomax Streaming📺",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
@@ -3987,6 +4179,78 @@
             "sat": "Astra 2F 28.2°e",
             "freq": "12246 V 27500 - 2/3",
             "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Brentford vs Manchester City "
+        },
+        {
+            "channel": "Solh TV",
+            "sat": "MonacoSat 52.0°e",
+            "freq": "10845 V 27500 - 2/3",
+            "encry": "FTA (MPEG-4)",
+            "link": "",
+            "related_to": " Brentford vs Manchester City "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Brentford vs Manchester City "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 27500 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Brentford vs Manchester City "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Brentford vs Manchester City "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Intelsat 23 53.0°w",
+            "freq": "4144 R 15650 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Brentford vs Manchester City "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Telstar 14R 63.0°w",
+            "freq": "11564 H 03320 - 1/2",
+            "encry": "PowerVu",
+            "link": "",
+            "related_to": " Brentford vs Manchester City "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Brentford vs Manchester City "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 31430 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Brentford vs Manchester City "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 2/3",
+            "encry": "HD PowerVu",
             "link": "",
             "related_to": " Brentford vs Manchester City "
         },
@@ -4573,6 +4837,70 @@
             "sat": "Astra 2F 28.2°e",
             "freq": "12207 V 27500 - 2/3",
             "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Newcastle United vs Sunderland "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Newcastle United vs Sunderland "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 27500 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Newcastle United vs Sunderland "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Newcastle United vs Sunderland "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Intelsat 23 53.0°w",
+            "freq": "4144 R 15650 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Newcastle United vs Sunderland "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Telstar 14R 63.0°w",
+            "freq": "11564 H 03320 - 1/2",
+            "encry": "PowerVu",
+            "link": "",
+            "related_to": " Newcastle United vs Sunderland "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Newcastle United vs Sunderland "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 31430 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Newcastle United vs Sunderland "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 2/3",
+            "encry": "HD PowerVu",
             "link": "",
             "related_to": " Newcastle United vs Sunderland "
         },
@@ -5701,6 +6029,70 @@
             "related_to": " Tottenham Hotspur vs Arsenal "
         },
         {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 27500 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Intelsat 23 53.0°w",
+            "freq": "4144 R 15650 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
+            "channel": "Sport 24 At Sea HD",
+            "sat": "Telstar 14R 63.0°w",
+            "freq": "11564 H 03320 - 1/2",
+            "encry": "PowerVu",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 31430 - 3/4",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
+            "channel": "Sport 24 In Flight HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
             "channel": "Sport TV 2 Azerbaijan",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
@@ -5861,6 +6253,48 @@
             "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Liverpool vs Leeds United "
+        },
+        {
+            "compet": "English Premier League - Week 15",
+            "match": " Fulham vs Brentford ",
+            "flags": {
+                "team1": "england",
+                "team2": "england"
+            },
+            "time": "15:00",
+            "date": "2026-12-12"
+        },
+        {
+            "channel": "Sport 24 Extra HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "PowerVu",
+            "link": "",
+            "related_to": " Fulham vs Brentford "
+        },
+        {
+            "channel": "Sport 24 Extra HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 27500 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Fulham vs Brentford "
+        },
+        {
+            "channel": "Sport 24 Extra HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 3/4",
+            "encry": "PowerVu [c]",
+            "link": "",
+            "related_to": " Fulham vs Brentford "
+        },
+        {
+            "channel": "Sport 24 Extra HD",
+            "sat": "Intelsat 23 53.0°w",
+            "freq": "4144 R 15650 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Fulham vs Brentford "
         },
         {
             "compet": "English Premier League - Week 15",
@@ -6296,6 +6730,38 @@
             "freq": "0000",
             "encry": "",
             "link": "https://www.hbomax.com",
+            "related_to": " Crystal Palace vs Manchester United "
+        },
+        {
+            "channel": "Sport 24 Extra HD",
+            "sat": "NSS 12 57.0°e",
+            "freq": "4095 R 30000 - 3/4",
+            "encry": "PowerVu",
+            "link": "",
+            "related_to": " Crystal Palace vs Manchester United "
+        },
+        {
+            "channel": "Sport 24 Extra HD",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12226 H 27500 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
+            "related_to": " Crystal Palace vs Manchester United "
+        },
+        {
+            "channel": "Sport 24 Extra HD",
+            "sat": "Intelsat 35e 34.5°w",
+            "freq": "4132 R 30000 - 3/4",
+            "encry": "PowerVu [c]",
+            "link": "",
+            "related_to": " Crystal Palace vs Manchester United "
+        },
+        {
+            "channel": "Sport 24 Extra HD",
+            "sat": "Intelsat 23 53.0°w",
+            "freq": "4144 R 15650 - 2/3",
+            "encry": "HD PowerVu",
+            "link": "",
             "related_to": " Crystal Palace vs Manchester United "
         },
         {
