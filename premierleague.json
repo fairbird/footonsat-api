@@ -1431,6 +1431,14 @@
             "related_to": " Tottenham Hotspur vs Arsenal "
         },
         {
+            "channel": "Diema Sport 2 4K",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
             "channel": "Diema Sport 2 HD",
             "sat": "Hellas Sat 3 39.0°e",
             "freq": "12137 V 30000 - 5/6",
@@ -1471,6 +1479,14 @@
             "related_to": " Tottenham Hotspur vs Arsenal "
         },
         {
+            "channel": "GEM Sport 1 HD",
+            "sat": "Al Yah 1 52.5°e",
+            "freq": "12034 V 27500 - 3/4",
+            "encry": "Free To Air HD",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
             "channel": "Idman TV HD",
             "sat": "AzerSpace 1 46.0°e",
             "freq": "11175 H 30000 - 5/6",
@@ -1507,6 +1523,14 @@
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
+            "channel": "Meraj TV",
+            "sat": "MonacoSat 52.0°e",
+            "freq": "11221 V 27500 - 2/3",
+            "encry": "FTA (MPEG-4)",
             "link": "",
             "related_to": " Tottenham Hotspur vs Arsenal "
         },
@@ -1783,6 +1807,14 @@
             "related_to": " Tottenham Hotspur vs Arsenal "
         },
         {
+            "channel": "Solh TV",
+            "sat": "MonacoSat 52.0°e",
+            "freq": "10845 V 27500 - 2/3",
+            "encry": "FTA (MPEG-4)",
+            "link": "",
+            "related_to": " Tottenham Hotspur vs Arsenal "
+        },
+        {
             "channel": "Sport 24 At Sea HD",
             "sat": "NSS 12 57.0°e",
             "freq": "4095 R 30000 - 3/4",
@@ -2032,7 +2064,7 @@
         },
         {
             "compet": "English Premier League - Week 15",
-            "match": " Liverpool vs Leeds United ",
+            "match": " Ipswich Town vs Newcastle United ",
             "flags": {
                 "team1": "england",
                 "team2": "england"
@@ -2041,12 +2073,20 @@
             "date": "2026-12-12"
         },
         {
-            "channel": "Premier Sports 1 Ireland HD",
-            "sat": "Astra 2F 28.2°e",
-            "freq": "12188 H 27500 - 2/3",
-            "encry": "HD VideoGuard",
+            "channel": "beIN Sports MENA 6 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10810 V 27500 - 2/3",
+            "encry": "HD Irdeto",
             "link": "",
-            "related_to": " Liverpool vs Leeds United "
+            "related_to": " Ipswich Town vs Newcastle United "
+        },
+        {
+            "channel": "beIN Sports MENA 6 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "11054 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Ipswich Town vs Newcastle United "
         },
         {
             "compet": "English Premier League - Week 15",
@@ -2057,6 +2097,22 @@
             },
             "time": "15:00",
             "date": "2026-12-12"
+        },
+        {
+            "channel": "beIN Sports MENA 5 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10810 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Fulham vs Brentford "
+        },
+        {
+            "channel": "beIN Sports MENA 5 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "11013 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Fulham vs Brentford "
         },
         {
             "channel": "Sport 24 Extra HD",
@@ -2092,6 +2148,48 @@
         },
         {
             "compet": "English Premier League - Week 15",
+            "match": " Liverpool vs Leeds United ",
+            "flags": {
+                "team1": "england",
+                "team2": "england"
+            },
+            "time": "15:00",
+            "date": "2026-12-12"
+        },
+        {
+            "channel": "beIN Sports MENA 1 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10810 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Liverpool vs Leeds United "
+        },
+        {
+            "channel": "beIN Sports MENA 1 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "11013 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Liverpool vs Leeds United "
+        },
+        {
+            "channel": "beIN Sports MENA English 1 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10850 V 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Liverpool vs Leeds United "
+        },
+        {
+            "channel": "Premier Sports 1 Ireland HD",
+            "sat": "Astra 2F 28.2°e",
+            "freq": "12188 H 27500 - 2/3",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Liverpool vs Leeds United "
+        },
+        {
+            "compet": "English Premier League - Week 15",
             "match": " Manchester City vs Chelsea ",
             "flags": {
                 "team1": "england",
@@ -2099,6 +2197,46 @@
             },
             "time": "17:30",
             "date": "2026-12-12"
+        },
+        {
+            "channel": "beIN MENA 4K UHD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "11310 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Manchester City vs Chelsea "
+        },
+        {
+            "channel": "beIN MENA 4K UHD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "12604 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Manchester City vs Chelsea "
+        },
+        {
+            "channel": "beIN Sports MENA 1 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10810 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Manchester City vs Chelsea "
+        },
+        {
+            "channel": "beIN Sports MENA 1 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "11013 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Manchester City vs Chelsea "
+        },
+        {
+            "channel": "beIN Sports MENA English 1 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10850 V 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Manchester City vs Chelsea "
         },
         {
             "channel": "Sky Go UK",
