@@ -2,166 +2,6 @@
     "footonsat": [
         {
             "compet": "NBA Regular Season",
-            "match": " Indiana Pacers vs Miami Heat ",
-            "flags": {
-                "team1": "assocnba",
-                "team2": "assocnba"
-            },
-            "time": "00:00",
-            "date": "2026-12-08"
-        },
-        {
-            "channel": "beIN Sports MENA 1 HD",
-            "sat": "Eshail 2 25.5°e",
-            "freq": "10810 H 27500 - 2/3",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Indiana Pacers vs Miami Heat "
-        },
-        {
-            "channel": "beIN Sports MENA 1 HD",
-            "sat": "Eutelsat 8 West B 8.0°w",
-            "freq": "11013 H 27500 - 2/3",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Indiana Pacers vs Miami Heat "
-        },
-        {
-            "channel": "Diema Sport 3 HD",
-            "sat": "AzerSpace 2 45.0°e",
-            "freq": "12520 V 30000 - 5/6",
-            "encry": "MPEG-4 Irdeto",
-            "link": "",
-            "related_to": " Indiana Pacers vs Miami Heat "
-        },
-        {
-            "channel": "Diema Sport 3 HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12214 V 30000 - 7/8",
-            "encry": "Bulcrypt",
-            "link": "",
-            "related_to": " Indiana Pacers vs Miami Heat "
-        },
-        {
-            "channel": "Diema Sport 3 HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12463 H 30000 - 5/6",
-            "encry": "HD Bulcrypt",
-            "link": "",
-            "related_to": " Indiana Pacers vs Miami Heat "
-        },
-        {
-            "channel": "Diema Sport 3 HD",
-            "sat": "Hotbird 13G 13.0°e",
-            "freq": "12673 V 30000 - 5/6",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Indiana Pacers vs Miami Heat "
-        },
-        {
-            "channel": "Diema Sport 3 HD",
-            "sat": "BulgariaSat 1 1.9°e",
-            "freq": "12207 V 30000 - 2/3",
-            "encry": "HD Bulcrypt",
-            "link": "",
-            "related_to": " Indiana Pacers vs Miami Heat "
-        },
-        {
-            "channel": "ESPN 3 Nederland HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Indiana Pacers vs Miami Heat "
-        },
-        {
-            "channel": "NBA League Pass",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Indiana Pacers vs Miami Heat "
-        },
-        {
-            "channel": "Peacock Premium USA",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Indiana Pacers vs Miami Heat "
-        },
-        {
-            "channel": "SportKlub 1 Slovenija HD",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "11471 H 30000 - 3/4",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Indiana Pacers vs Miami Heat "
-        },
-        {
-            "compet": "NBA Regular Season",
-            "match": " Toronto Raptors vs Charlotte Hornets ",
-            "flags": {
-                "team1": "asonba",
-                "team2": "assocnba"
-            },
-            "time": "00:30",
-            "date": "2026-12-08"
-        },
-        {
-            "channel": "NBA League Pass",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Toronto Raptors vs Charlotte Hornets "
-        },
-        {
-            "channel": "Sport TV1 Portugal HD",
-            "sat": "Hispasat 30W-5 30.0°w",
-            "freq": "12246 H 27500 - 3/4",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Toronto Raptors vs Charlotte Hornets "
-        },
-        {
-            "compet": "NBA Regular Season",
-            "match": " New Orleans Pelicans vs Golden State Warriors ",
-            "flags": {
-                "team1": "assocnba",
-                "team2": "assocnba"
-            },
-            "time": "01:00",
-            "date": "2026-12-08"
-        },
-        {
-            "channel": "NBA League Pass",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " New Orleans Pelicans vs Golden State Warriors "
-        },
-        {
-            "compet": "NBA Regular Season",
-            "match": " Chicago Bulls vs Brooklyn Nets ",
-            "flags": {
-                "team1": "assocnba",
-                "team2": "assocnba"
-            },
-            "time": "01:00",
-            "date": "2026-12-08"
-        },
-        {
-            "channel": "NBA League Pass",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Chicago Bulls vs Brooklyn Nets "
-        },
-        {
-            "compet": "NBA Regular Season",
             "match": " Washington Wizards vs Indiana Pacers ",
             "flags": {
                 "team1": "assocnba",
@@ -1005,12 +845,62 @@
             "date": "2026-12-16"
         },
         {
+            "channel": "beIN Sports France 1 HD",
+            "sat": "Astra 1M 19.2°e",
+            "freq": "11856 V 29700 - 2/3",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Portland Trail Blazers vs Denver Nuggets "
+        },
+        {
+            "channel": "beIN Sports France 1 HD",
+            "sat": "Eutelsat 5 West A 5.0°w",
+            "freq": "12564 V 29950 - 2/3",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Portland Trail Blazers vs Denver Nuggets "
+        },
+        {
             "channel": "NBA League Pass",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "LiveOnSat.com",
             "link": "",
             "related_to": " Portland Trail Blazers vs Denver Nuggets "
+        },
+        {
+            "compet": "NBA Regular Season",
+            "match": " Boston Celtics vs Washington Wizards ",
+            "flags": {
+                "team1": "assocnba",
+                "team2": "assocnba"
+            },
+            "time": "00:00",
+            "date": "2026-12-17"
+        },
+        {
+            "channel": "beIN Sports France 1 HD",
+            "sat": "Astra 1M 19.2°e",
+            "freq": "11856 V 29700 - 2/3",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Boston Celtics vs Washington Wizards "
+        },
+        {
+            "channel": "beIN Sports France 1 HD",
+            "sat": "Eutelsat 5 West A 5.0°w",
+            "freq": "12564 V 29950 - 2/3",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Boston Celtics vs Washington Wizards "
+        },
+        {
+            "channel": "NBA League Pass",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Boston Celtics vs Washington Wizards "
         },
         {
             "compet": "NBA Regular Season",
@@ -1083,24 +973,6 @@
             "encry": "LiveOnSat.com",
             "link": "",
             "related_to": " Charlotte Hornets vs Los Angeles Clippers "
-        },
-        {
-            "compet": "NBA Regular Season",
-            "match": " Boston Celtics vs Washington Wizards ",
-            "flags": {
-                "team1": "assocnba",
-                "team2": "assocnba"
-            },
-            "time": "00:00",
-            "date": "2026-12-17"
-        },
-        {
-            "channel": "NBA League Pass",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Boston Celtics vs Washington Wizards "
         },
         {
             "compet": "NBA Regular Season",
@@ -1237,6 +1109,22 @@
             },
             "time": "02:30",
             "date": "2026-12-17"
+        },
+        {
+            "channel": "beIN Sports France 2 HD",
+            "sat": "Astra 1M 19.2°e",
+            "freq": "11856 V 29700 - 2/3",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Minnesota Timberwolves vs Los Angeles Lakers "
+        },
+        {
+            "channel": "beIN Sports France 2 HD",
+            "sat": "Eutelsat 5 West A 5.0°w",
+            "freq": "12564 V 29950 - 2/3",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Minnesota Timberwolves vs Los Angeles Lakers "
         },
         {
             "channel": "NBA League Pass",
