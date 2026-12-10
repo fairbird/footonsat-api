@@ -11,6 +11,14 @@
             "date": "2026-12-12"
         },
         {
+            "channel": "ESPN 2 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11856 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Utrecht vs Fortuna Sittard "
+        },
+        {
             "channel": "ESPN Extra Nederland",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -29,6 +37,14 @@
             "date": "2026-12-12"
         },
         {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Heerenveen vs Go Ahead Eagles "
+        },
+        {
             "channel": "ESPN Extra Nederland",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -45,6 +61,14 @@
             },
             "time": "20:00",
             "date": "2026-12-12"
+        },
+        {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " PEC Zwolle vs Excelsior "
         },
         {
             "channel": "ESPN Extra Nederland",
@@ -69,6 +93,14 @@
             "sat": "Astra 3B 23.5°e",
             "freq": "11798 H 30000 - 3/4",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " PSV Eindhoven vs Telstar "
+        },
+        {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " PSV Eindhoven vs Telstar "
         },
@@ -99,6 +131,14 @@
             "related_to": " Groningen vs Feyenoord "
         },
         {
+            "channel": "ESPN 2 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11856 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Groningen vs Feyenoord "
+        },
+        {
             "channel": "ESPN Extra Nederland",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -115,6 +155,14 @@
             },
             "time": "13:30",
             "date": "2026-12-13"
+        },
+        {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Willem II vs ADO Den Haag "
         },
         {
             "channel": "ESPN Extra Nederland",
@@ -175,30 +223,20 @@
             "related_to": " AZ Alkmaar vs NEC Nijmegen "
         },
         {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " AZ Alkmaar vs NEC Nijmegen "
+        },
+        {
             "channel": "ESPN Extra Nederland",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "",
             "link": "",
             "related_to": " AZ Alkmaar vs NEC Nijmegen "
-        },
-        {
-            "compet": "Dutch Eredivisie - Week 16",
-            "match": " Twente vs Sparta Rotterdam ",
-            "flags": {
-                "team1": "holland",
-                "team2": "holland"
-            },
-            "time": "16:00",
-            "date": "2026-12-13"
-        },
-        {
-            "channel": "ESPN Extra Nederland",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Twente vs Sparta Rotterdam "
         },
         {
             "compet": "Dutch Eredivisie - Week 16",
@@ -219,12 +257,376 @@
             "related_to": " Ajax vs Cambuur-Leeuwarden "
         },
         {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Ajax vs Cambuur-Leeuwarden "
+        },
+        {
             "channel": "ESPN Extra Nederland",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "",
             "link": "",
             "related_to": " Ajax vs Cambuur-Leeuwarden "
+        },
+        {
+            "compet": "Dutch Cup (KNVB Beker) - Round of 32",
+            "match": " GVVV vs Feyenoord ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "17:45",
+            "date": "2026-12-16"
+        },
+        {
+            "channel": "ESPN 2 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11856 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " GVVV vs Feyenoord "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " GVVV vs Feyenoord "
+        },
+        {
+            "compet": "Dutch Cup (KNVB Beker) - Round of 32",
+            "match": " Hoek vs AZ Alkmaar ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "19:00",
+            "date": "2026-12-16"
+        },
+        {
+            "channel": "ESPN 3 Nederland HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Hoek vs AZ Alkmaar "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Hoek vs AZ Alkmaar "
+        },
+        {
+            "compet": "Dutch Cup (KNVB Beker) - Round of 32",
+            "match": " PSV Eindhoven vs Vitesse Arnhem ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "20:00",
+            "date": "2026-12-16"
+        },
+        {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " PSV Eindhoven vs Vitesse Arnhem "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " PSV Eindhoven vs Vitesse Arnhem "
+        },
+        {
+            "compet": "Dutch Cup (KNVB Beker) - Round of 32",
+            "match": " Excelsior 31 vs NEC Nijmegen ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "17:45",
+            "date": "2026-12-17"
+        },
+        {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Excelsior 31 vs NEC Nijmegen "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Excelsior 31 vs NEC Nijmegen "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 17",
+            "match": " Telstar vs Willem II ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "19:00",
+            "date": "2026-12-18"
+        },
+        {
+            "channel": "ESPN 2 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11856 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Telstar vs Willem II "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Telstar vs Willem II "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 17",
+            "match": " Excelsior vs AZ Alkmaar ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "15:30",
+            "date": "2026-12-19"
+        },
+        {
+            "channel": "ESPN 2 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11856 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Excelsior vs AZ Alkmaar "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Excelsior vs AZ Alkmaar "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 17",
+            "match": " Fortuna Sittard vs Sparta Rotterdam ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "17:45",
+            "date": "2026-12-19"
+        },
+        {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Fortuna Sittard vs Sparta Rotterdam "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fortuna Sittard vs Sparta Rotterdam "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 17",
+            "match": " Utrecht vs Heerenveen ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "20:00",
+            "date": "2026-12-19"
+        },
+        {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Utrecht vs Heerenveen "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Utrecht vs Heerenveen "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 17",
+            "match": " NEC Nijmegen vs ADO Den Haag ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "11:15",
+            "date": "2026-12-20"
+        },
+        {
+            "channel": "ESPN 2 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11856 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " NEC Nijmegen vs ADO Den Haag "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " NEC Nijmegen vs ADO Den Haag "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 17",
+            "match": " Cambuur-Leeuwarden vs Groningen ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "13:30",
+            "date": "2026-12-20"
+        },
+        {
+            "channel": "ESPN 3 Nederland HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Cambuur-Leeuwarden vs Groningen "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Cambuur-Leeuwarden vs Groningen "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 17",
+            "match": " Feyenoord vs Twente ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "13:30",
+            "date": "2026-12-20"
+        },
+        {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Feyenoord vs Twente "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Feyenoord vs Twente "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 17",
+            "match": " Go Ahead Eagles vs Ajax ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "15:45",
+            "date": "2026-12-20"
+        },
+        {
+            "channel": "ESPN 2 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11856 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Go Ahead Eagles vs Ajax "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Go Ahead Eagles vs Ajax "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 17",
+            "match": " PSV Eindhoven vs PEC Zwolle ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "19:00",
+            "date": "2026-12-20"
+        },
+        {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " PSV Eindhoven vs PEC Zwolle "
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " PSV Eindhoven vs PEC Zwolle "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 16",
+            "match": " Twente vs Sparta Rotterdam ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "17:45",
+            "date": "2027-02-06"
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Twente vs Sparta Rotterdam "
         }
     ]
 }
