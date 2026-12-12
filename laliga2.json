@@ -113,6 +113,14 @@
             "date": "2026-12-12"
         },
         {
+            "channel": "beIN Sports 2 HD",
+            "sat": "Measat 3b 91.5°e",
+            "freq": "10732 V 30000 - 5/6",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Las Palmas vs Celta Vigo II "
+        },
+        {
             "channel": "DAZN España",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -141,6 +149,30 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
             "encry": "",
+            "link": "",
+            "related_to": " Las Palmas vs Celta Vigo II "
+        },
+        {
+            "channel": "ST Sports Life",
+            "sat": "Thor 6 5.0°e",
+            "freq": "12418 H 27500 - 3/4",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Las Palmas vs Celta Vigo II "
+        },
+        {
+            "channel": "ST Sports Life",
+            "sat": "Eutelsat 5 West A 5.0°w",
+            "freq": "4171 R 30000 - 3/4",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Las Palmas vs Celta Vigo II "
+        },
+        {
+            "channel": "ST Sports Life",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "4172 R 30000 - 3/4",
+            "encry": "Conax",
             "link": "",
             "related_to": " Las Palmas vs Celta Vigo II "
         },
@@ -373,6 +405,32 @@
             "encry": "",
             "link": "https://www.premiersports.com/fr/live-now-on-demand",
             "related_to": " Almería vs Real Valladolid "
+        },
+        {
+            "compet": "Spanish La Liga 2 - Week 19",
+            "match": " Castellón vs Granada ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "20:00",
+            "date": "2026-12-20"
+        },
+        {
+            "channel": "Nova Sport 3 Czech HD",
+            "sat": "Astra 3B 23.5°e",
+            "freq": "11934 V 27500 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Castellón vs Granada "
+        },
+        {
+            "channel": "Nova Sport 3 Czech HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11977 H 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Castellón vs Granada "
         }
     ]
 }
