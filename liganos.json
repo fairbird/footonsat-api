@@ -2,24 +2,6 @@
     "footonsat": [
         {
             "compet": "Portuguese Liga 1 - Week 14",
-            "match": " Academico Viseu vs Arouca ",
-            "flags": {
-                "team1": "portugal",
-                "team2": "portugal"
-            },
-            "time": "20:15",
-            "date": "2026-12-11"
-        },
-        {
-            "channel": "Sport TV1 Portugal HD",
-            "sat": "Hispasat 30W-5 30.0°w",
-            "freq": "12246 H 27500 - 3/4",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Academico Viseu vs Arouca "
-        },
-        {
-            "compet": "Portuguese Liga 1 - Week 14",
             "match": " Estoril vs Santa Clara ",
             "flags": {
                 "team1": "portugal",
@@ -101,6 +83,70 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Gil Vicente vs Sporting Lisbon "
+        },
+        {
+            "channel": "Digi Sport 4 Romania",
+            "sat": "Intelsat 10-02 1.0°w",
+            "freq": "12687 H 27500 - 3/4",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Gil Vicente vs Sporting Lisbon "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Horizons 2 84.8°e",
+            "freq": "11840 H 28800 - 2/3",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Gil Vicente vs Sporting Lisbon "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "ABS 2A 75.0°e",
+            "freq": "11920 V 45000 - 2/3",
+            "encry": "MPEG-4 Irdeto",
+            "link": "",
+            "related_to": " Gil Vicente vs Sporting Lisbon "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Express AT2 56.0°e",
+            "freq": "12476 R 27500 - 5/6",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Gil Vicente vs Sporting Lisbon "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Express AMU1 36.1°e",
+            "freq": "12380 L 27500 - 3/4",
+            "encry": "HD Exset",
+            "link": "",
+            "related_to": " Gil Vicente vs Sporting Lisbon "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
+            "link": "",
+            "related_to": " Gil Vicente vs Sporting Lisbon "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
+            "link": "",
+            "related_to": " Gil Vicente vs Sporting Lisbon "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Gil Vicente vs Sporting Lisbon "
         },
@@ -209,9 +255,9 @@
             "related_to": " FC Porto vs Estrela Amadora "
         },
         {
-            "channel": "beIN Sports MENA French 1 HD",
+            "channel": "beIN Sports MENA French 2 HD",
             "sat": "Eshail 2 25.5°e",
-            "freq": "11390 V 27500 - 2/3",
+            "freq": "10850 H 27500 - 2/3",
             "encry": "HD Irdeto",
             "link": "",
             "related_to": " FC Porto vs Estrela Amadora "
@@ -237,6 +283,70 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " FC Porto vs Estrela Amadora "
+        },
+        {
+            "channel": "Digi Sport 4 Romania",
+            "sat": "Intelsat 10-02 1.0°w",
+            "freq": "12687 H 27500 - 3/4",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " FC Porto vs Estrela Amadora "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Horizons 2 84.8°e",
+            "freq": "11840 H 28800 - 2/3",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " FC Porto vs Estrela Amadora "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "ABS 2A 75.0°e",
+            "freq": "11920 V 45000 - 2/3",
+            "encry": "MPEG-4 Irdeto",
+            "link": "",
+            "related_to": " FC Porto vs Estrela Amadora "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Express AT2 56.0°e",
+            "freq": "12476 R 27500 - 5/6",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " FC Porto vs Estrela Amadora "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Express AMU1 36.1°e",
+            "freq": "12380 L 27500 - 3/4",
+            "encry": "HD Exset",
+            "link": "",
+            "related_to": " FC Porto vs Estrela Amadora "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
+            "link": "",
+            "related_to": " FC Porto vs Estrela Amadora "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
+            "link": "",
+            "related_to": " FC Porto vs Estrela Amadora "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " FC Porto vs Estrela Amadora "
         },
@@ -303,6 +413,70 @@
             "sat": "Hispasat 30W-5 30.0°w",
             "freq": "12246 H 27500 - 3/4",
             "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Benfica vs Sporting Braga "
+        },
+        {
+            "channel": "Digi Sport 4 Romania",
+            "sat": "Intelsat 10-02 1.0°w",
+            "freq": "12687 H 27500 - 3/4",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Benfica vs Sporting Braga "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Horizons 2 84.8°e",
+            "freq": "11840 H 28800 - 2/3",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Benfica vs Sporting Braga "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "ABS 2A 75.0°e",
+            "freq": "11920 V 45000 - 2/3",
+            "encry": "MPEG-4 Irdeto",
+            "link": "",
+            "related_to": " Benfica vs Sporting Braga "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Express AT2 56.0°e",
+            "freq": "12476 R 27500 - 5/6",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Benfica vs Sporting Braga "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Express AMU1 36.1°e",
+            "freq": "12380 L 27500 - 3/4",
+            "encry": "HD Exset",
+            "link": "",
+            "related_to": " Benfica vs Sporting Braga "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
+            "link": "",
+            "related_to": " Benfica vs Sporting Braga "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
+            "link": "",
+            "related_to": " Benfica vs Sporting Braga "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Benfica vs Sporting Braga "
         },

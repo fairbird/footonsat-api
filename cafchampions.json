@@ -1,6 +1,32 @@
 {
     "footonsat": [
         {
+            "compet": "CAF African Confederation Cup - Round 2",
+            "match": " CR Belouizdad vs Red Arrows ",
+            "flags": {
+                "team1": "algeria",
+                "team2": "zambia"
+            },
+            "time": "19:00",
+            "date": "2026-12-12"
+        },
+        {
+            "channel": "beIN Sports MENA 8 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10810 V 27500 - 2/3",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " CR Belouizdad vs Red Arrows "
+        },
+        {
+            "channel": "beIN Sports MENA 8 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "11054 H 27500 - 2/3",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " CR Belouizdad vs Red Arrows "
+        },
+        {
             "compet": "CAF African Champions League - Regular season - 3",
             "match": " Pyramids vs Al Hilal Omdurman ",
             "flags": {
@@ -25,6 +51,78 @@
             "encry": "MPEG-4 Viaccess",
             "link": "",
             "related_to": " Pyramids vs Al Hilal Omdurman "
+        },
+        {
+            "compet": "CAF African Champions League - Regular season - 3",
+            "match": " Espérance ST vs Petro de Luanda ",
+            "flags": {
+                "team1": "tunisia",
+                "team2": "angola"
+            },
+            "time": "19:00",
+            "date": "2026-12-18"
+        },
+        {
+            "compet": "CAF African Champions League - Regular season - 3",
+            "match": " Zamalek vs Young Africans ",
+            "flags": {
+                "team1": "egypt",
+                "team2": "tanzania"
+            },
+            "time": "16:00",
+            "date": "2026-12-19"
+        },
+        {
+            "channel": "beIN Sports MENA 2 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10810 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Zamalek vs Young Africans "
+        },
+        {
+            "channel": "beIN Sports MENA 2 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "11013 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Zamalek vs Young Africans "
+        },
+        {
+            "compet": "CAF African Confederation Cup - Caf Confederation Cup - 3",
+            "match": " FAR Rabat vs Azam ",
+            "flags": {
+                "team1": "morocco",
+                "team2": "tanzania"
+            },
+            "time": "19:00",
+            "date": "2026-12-19"
+        },
+        {
+            "channel": "beIN Sports France 5 HD max",
+            "sat": "Astra 1M 19.2°e",
+            "freq": "11856 V 29700 - 2/3",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " FAR Rabat vs Azam "
+        },
+        {
+            "channel": "beIN Sports France 5 HD max",
+            "sat": "Eutelsat 5 West A 5.0°w",
+            "freq": "11471 V 29950 - 3/4",
+            "encry": "MPEG-4 Viaccess",
+            "link": "",
+            "related_to": " FAR Rabat vs Azam "
+        },
+        {
+            "compet": "CAF African Champions League - Regular season - 3",
+            "match": " Nahdat Berkane vs Simba ",
+            "flags": {
+                "team1": "morocco",
+                "team2": "tanzania"
+            },
+            "time": "19:00",
+            "date": "2026-12-19"
         }
     ]
 }
