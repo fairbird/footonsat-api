@@ -237,6 +237,54 @@
             "date": "2026-12-15"
         },
         {
+            "channel": "Diema Sport HD",
+            "sat": "AzerSpace 2 45.0°e",
+            "freq": "12520 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Levski Sofia vs Ludogorets "
+        },
+        {
+            "channel": "Diema Sport HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12137 V 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Levski Sofia vs Ludogorets "
+        },
+        {
+            "channel": "Diema Sport HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Levski Sofia vs Ludogorets "
+        },
+        {
+            "channel": "Diema Sport HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12271 H 30000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Levski Sofia vs Ludogorets "
+        },
+        {
+            "channel": "Diema Sport HD",
+            "sat": "BulgariaSat 1 1.9°e",
+            "freq": "12418 H 30000 - 2/3",
+            "encry": "HD Bulcrypt",
+            "link": "",
+            "related_to": " Levski Sofia vs Ludogorets "
+        },
+        {
+            "channel": "SportKlub 2 Hrvatska",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11678 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Levski Sofia vs Ludogorets "
+        },
+        {
             "channel": "SportKlub 3 Slovenija",
             "sat": "Eutelsat 16A 16.0°e",
             "freq": "11231 V 42000 - 5/6",
@@ -469,6 +517,54 @@
             "related_to": " Al Ahli vs Al Ettifaq "
         },
         {
+            "channel": "Spíler 1 TV Hungary HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11766 V 28000 - 7/8",
+            "encry": "Cryptoworks",
+            "link": "",
+            "related_to": " Al Ahli vs Al Ettifaq "
+        },
+        {
+            "channel": "Spíler 1 TV Hungary HD",
+            "sat": "Thor 5 0.8°w",
+            "freq": "12130 H 28000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Al Ahli vs Al Ettifaq "
+        },
+        {
+            "channel": "Spíler 1 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "10722 V 30000 - 2/3",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Al Ahli vs Al Ettifaq "
+        },
+        {
+            "channel": "Spíler 1 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11389 H 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Al Ahli vs Al Ettifaq "
+        },
+        {
+            "channel": "SuperSport ESPN HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "10970 V 30000 - 5/6",
+            "encry": "Irdeto",
+            "link": "",
+            "related_to": " Al Ahli vs Al Ettifaq "
+        },
+        {
+            "channel": "SuperSport ESPN HD",
+            "sat": "Intelsat 36 68.5°e",
+            "freq": "11728 V 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Al Ahli vs Al Ettifaq "
+        },
+        {
             "channel": "Thmanyah KSA",
             "sat": "Download APP 0.0°",
             "freq": "0000 0",
@@ -581,6 +677,24 @@
             "related_to": " Durban City vs Marumo Gallants "
         },
         {
+            "compet": "South African Premiership - Week 13",
+            "match": " Stellenbosch vs Milford ",
+            "flags": {
+                "team1": "southafrica",
+                "team2": "southafrica"
+            },
+            "time": "17:30",
+            "date": "2026-12-15"
+        },
+        {
+            "channel": "SuperSport OTT 2",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Stellenbosch vs Milford "
+        },
+        {
             "compet": "Spanish Cup (Copa del Rey) - Round of 32",
             "match": " Zamora vs Real Betis ",
             "flags": {
@@ -595,6 +709,22 @@
             "sat": "Eutelsat 16A 16.0°e",
             "freq": "11595 H 30000 - 3/4",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " Zamora vs Real Betis "
+        },
+        {
+            "channel": "Eleven Sports 2 Polska HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "11488 V 27500 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Zamora vs Real Betis "
+        },
+        {
+            "channel": "Eleven Sports 2 Polska HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "11488 H 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Zamora vs Real Betis "
         },
@@ -716,6 +846,38 @@
             "freq": "0000 0",
             "encry": "",
             "link": "https://www.premiersports.com/fr/live-now-on-demand",
+            "related_to": " Zamora vs Real Betis "
+        },
+        {
+            "channel": "Sport 2 Hungary HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11766 V 28000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Zamora vs Real Betis "
+        },
+        {
+            "channel": "Sport 2 Hungary HD",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Zamora vs Real Betis "
+        },
+        {
+            "channel": "Sport 2 Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Zamora vs Real Betis "
+        },
+        {
+            "channel": "Sport 2 Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "10806 V 30000 - 3/4",
+            "encry": "MPEG-4 Conax",
+            "link": "",
             "related_to": " Zamora vs Real Betis "
         },
         {
@@ -923,10 +1085,26 @@
             "related_to": " Manchester City vs Bradford City "
         },
         {
+            "channel": "Arena Premium 1 BiH HD",
+            "sat": "Astra 3B 23.5°e",
+            "freq": "0000 0",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Manchester City vs Bradford City "
+        },
+        {
             "channel": "Arena Premium 1 Slovenija",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "",
+            "link": "",
+            "related_to": " Manchester City vs Bradford City "
+        },
+        {
+            "channel": "Arena Premium 4 Srbija HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12246 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Manchester City vs Bradford City "
         },
@@ -942,6 +1120,14 @@
             "channel": "Arena Sport 2 Hrvatska HD",
             "sat": "Eutelsat 16A 16.0°e",
             "freq": "11595 H 30000 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Manchester City vs Bradford City "
+        },
+        {
+            "channel": "Azam Sports 2 HD",
+            "sat": "Eutelsat 7C 7.0°e",
+            "freq": "10981 V 45000 - 5/6",
             "encry": "HD NagraVision",
             "link": "",
             "related_to": " Manchester City vs Bradford City "
@@ -1259,6 +1445,46 @@
             "related_to": " Manchester City vs Bradford City "
         },
         {
+            "channel": "SuperSport Grandstand HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11130 H 30000 - 5/6",
+            "encry": "Irdeto",
+            "link": "",
+            "related_to": " Manchester City vs Bradford City "
+        },
+        {
+            "channel": "SuperSport Grandstand HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11554 V 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Manchester City vs Bradford City "
+        },
+        {
+            "channel": "SuperSport Premier League HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11554 V 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Manchester City vs Bradford City "
+        },
+        {
+            "channel": "SuperSport Premier League HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11130 V 30000 - 5/6",
+            "encry": "Irdeto",
+            "link": "",
+            "related_to": " Manchester City vs Bradford City "
+        },
+        {
+            "channel": "TV2 Play Norge📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://play.tv2.no/sport",
+            "related_to": " Manchester City vs Bradford City "
+        },
+        {
             "channel": "TV3 MAX Dansk HD",
             "sat": "Thor 6 5.0°e",
             "freq": "11345 V 30000 - 3/4",
@@ -1275,10 +1501,34 @@
             "related_to": " Manchester City vs Bradford City "
         },
         {
+            "channel": "TV3+ Norge HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12437 H 30000 - 2/3",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Manchester City vs Bradford City "
+        },
+        {
+            "channel": "TV3+ Norge HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "10903 V 25000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Manchester City vs Bradford City "
+        },
+        {
             "channel": "V Sport Premium HD",
             "sat": "Thor 6 0.8°w",
             "freq": "10903 V 25000 - 3/4",
             "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Manchester City vs Bradford City "
+        },
+        {
+            "channel": "ViaPlay 2 Urheilu HD",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11278 V 25000 - 3/4",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Manchester City vs Bradford City "
         },
@@ -1349,6 +1599,22 @@
             "date": "2026-12-15"
         },
         {
+            "channel": "Arena Premium 3 BiH HD",
+            "sat": "Astra 3B 23.5°e",
+            "freq": "0000 0",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Real Zaragoza vs Barcelona "
+        },
+        {
+            "channel": "Arena Premium 5 Srbija HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12304 H 30000 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Real Zaragoza vs Barcelona "
+        },
+        {
             "channel": "Arena Sport 1 Slovenija HD",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -1385,6 +1651,14 @@
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
             "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Real Zaragoza vs Barcelona "
+        },
+        {
+            "channel": "Eleven Sports 1 Polska HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "11488 H 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Real Zaragoza vs Barcelona "
         },
@@ -1621,6 +1895,38 @@
             "related_to": " Real Zaragoza vs Barcelona "
         },
         {
+            "channel": "Sport 2 Hungary HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11766 V 28000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Real Zaragoza vs Barcelona "
+        },
+        {
+            "channel": "Sport 2 Hungary HD",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Real Zaragoza vs Barcelona "
+        },
+        {
+            "channel": "Sport 2 Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "10806 V 30000 - 3/4",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Real Zaragoza vs Barcelona "
+        },
+        {
+            "channel": "Sport 2 Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Real Zaragoza vs Barcelona "
+        },
+        {
             "channel": "TV3 Catalunya HD",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -1691,6 +1997,30 @@
             "sat": "Thor 6 0.8°w",
             "freq": "11804 V 30000 - 3/4",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " Bologna vs Palermo "
+        },
+        {
+            "channel": "Arena Premium 2 BiH HD",
+            "sat": "Astra 3B 23.5°e",
+            "freq": "0000 0",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Bologna vs Palermo "
+        },
+        {
+            "channel": "Arena Sport 1x2 Srbija",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12402 V 30000 - 3/4",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Bologna vs Palermo "
+        },
+        {
+            "channel": "Arena Sport 1x2 Srbija",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11366 V 30000 - 3/4",
+            "encry": "MPEG-4 Irdeto",
             "link": "",
             "related_to": " Bologna vs Palermo "
         },
@@ -1799,10 +2129,50 @@
             "related_to": " Bologna vs Palermo "
         },
         {
+            "channel": "Megogo Futbol 1📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://megogo.net/en/tv/channels/4075301-megogo-football-first-online.html",
+            "related_to": " Bologna vs Palermo "
+        },
+        {
+            "channel": "Megogo Sport Ukraine HD 📺",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12285 V 30000 - 2/3",
+            "encry": "Free To Air HD",
+            "link": "https://megogo.net/pl/tv/channels/21409737-m-sports-online.html",
+            "related_to": " Bologna vs Palermo "
+        },
+        {
+            "channel": "Megogo Sport Ukraine HD 📺",
+            "sat": "Astra 4A 5.0°e",
+            "freq": "12073 H 30000 - 2/3",
+            "encry": "Free To Air HD",
+            "link": "https://megogo.net/pl/tv/channels/21409737-m-sports-online.html",
+            "related_to": " Bologna vs Palermo "
+        },
+        {
             "channel": "Nova Sports 1 Hellas HD",
             "sat": "Hotbird 13F 13.0°e",
             "freq": "12130 H 27500 - 3/4",
             "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Bologna vs Palermo "
+        },
+        {
+            "channel": "Polsat Sport 2 HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "12265 V 27500 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Bologna vs Palermo "
+        },
+        {
+            "channel": "Polsat Sport 2 HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "12265 V 27500 - 3/4",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Bologna vs Palermo "
         },
@@ -1879,6 +2249,14 @@
             "related_to": " Bologna vs Palermo "
         },
         {
+            "channel": "VG+ Sport Norge📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://www.vgtv.no/live",
+            "related_to": " Bologna vs Palermo "
+        },
+        {
             "channel": "Ziggo Sport 2",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
@@ -1909,6 +2287,22 @@
             "sat": "Eutelsat 16A 16.0°e",
             "freq": "11554 V 30000 - 5/6",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " Cartagena vs Sevilla "
+        },
+        {
+            "channel": "Eleven Sports 2 Polska HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "11488 V 27500 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Cartagena vs Sevilla "
+        },
+        {
+            "channel": "Eleven Sports 2 Polska HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "11488 H 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Cartagena vs Sevilla "
         },
