@@ -219,6 +219,22 @@
             "related_to": " Al Riyadh vs Al Hilal "
         },
         {
+            "channel": "SuperSport ESPN HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "10970 V 30000 - 5/6",
+            "encry": "Irdeto",
+            "link": "",
+            "related_to": " Al Riyadh vs Al Hilal "
+        },
+        {
+            "channel": "SuperSport ESPN HD",
+            "sat": "Intelsat 36 68.5°e",
+            "freq": "11728 V 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Al Riyadh vs Al Hilal "
+        },
+        {
             "channel": "Thmanyah KSA",
             "sat": "Download APP 0.0°",
             "freq": "0000 0",
@@ -493,6 +509,22 @@
             "related_to": " Trabzonspor vs Kocaelispor "
         },
         {
+            "channel": "SuperSport ESPN 2 HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "10970 V 30000 - 5/6",
+            "encry": "Irdeto",
+            "link": "",
+            "related_to": " Trabzonspor vs Kocaelispor "
+        },
+        {
+            "channel": "SuperSport ESPN 2 HD",
+            "sat": "Intelsat 36 68.5°e",
+            "freq": "11728 V 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Trabzonspor vs Kocaelispor "
+        },
+        {
             "compet": "Türkiye 1. Lig - Week 19",
             "match": " Manisa FK vs Sariyer ",
             "flags": {
@@ -643,32 +675,6 @@
             "related_to": " Wolfsburg vs Union Berlin "
         },
         {
-            "compet": "Norwegian Eliteserien - Promotion/Relegation FINAL (2nd Leg)",
-            "match": " HamKam vs Kongsvinger ",
-            "flags": {
-                "team1": "norway",
-                "team2": "norway"
-            },
-            "time": "17:00",
-            "date": "2026-12-21"
-        },
-        {
-            "channel": "Direkte Sport📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://www.direktesport.no/sport/a1da5593-7bc1-4c70-92da-19e5953a1f9b",
-            "related_to": " HamKam vs Kongsvinger "
-        },
-        {
-            "channel": "TV2 Play Norge📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://play.tv2.no/sport",
-            "related_to": " HamKam vs Kongsvinger "
-        },
-        {
             "compet": "Cypriot 1. Division - Week 15",
             "match": " Krasava FC vs Omonia Aradippou ",
             "flags": {
@@ -711,6 +717,56 @@
             "encry": "",
             "link": "",
             "related_to": " Olympiakos Nicosia vs Pafos FC "
+        },
+        {
+            "compet": "Norwegian Eliteserien - Play-Off FINAL (2nd Leg) [1-1]",
+            "match": " HamKam vs Kongsvinger ",
+            "flags": {
+                "team1": "norway",
+                "team2": "norway"
+            },
+            "time": "17:00",
+            "date": "2026-12-21"
+        },
+        {
+            "channel": "Direkte Sport📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://www.direktesport.no/sport/a1da5593-7bc1-4c70-92da-19e5953a1f9b",
+            "related_to": " HamKam vs Kongsvinger "
+        },
+        {
+            "channel": "Sport 3 Ukraine",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " HamKam vs Kongsvinger "
+        },
+        {
+            "channel": "TV2 Play Norge📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://play.tv2.no/sport",
+            "related_to": " HamKam vs Kongsvinger "
+        },
+        {
+            "channel": "TV2 Sport 1 Norge HD",
+            "sat": "Thor 6 5.0°e",
+            "freq": "11385 V 30000 - 3/4",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " HamKam vs Kongsvinger "
+        },
+        {
+            "channel": "TV2 Sport 1 Norge HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "10747 H 25000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " HamKam vs Kongsvinger "
         },
         {
             "compet": "Saudi Pro League - Week 9",
@@ -1869,6 +1925,54 @@
             "sat": "Eutelsat 16A 16.0°e",
             "freq": "10845 H 30000 - 3/5",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " Chelsea vs Aston Villa "
+        },
+        {
+            "channel": "SuperSport Grandstand HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11130 H 30000 - 5/6",
+            "encry": "Irdeto",
+            "link": "",
+            "related_to": " Chelsea vs Aston Villa "
+        },
+        {
+            "channel": "SuperSport Grandstand HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11554 V 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Chelsea vs Aston Villa "
+        },
+        {
+            "channel": "SuperSport MáXimo 1 HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11594 V 27500 - 5/6",
+            "encry": "Irdeto",
+            "link": "",
+            "related_to": " Chelsea vs Aston Villa "
+        },
+        {
+            "channel": "SuperSport MáXimo 1 HD",
+            "sat": "Intelsat 36 68.5°e",
+            "freq": "11808 H 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Chelsea vs Aston Villa "
+        },
+        {
+            "channel": "SuperSport Premier League HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11554 V 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Chelsea vs Aston Villa "
+        },
+        {
+            "channel": "SuperSport Premier League HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11130 V 30000 - 5/6",
+            "encry": "Irdeto",
             "link": "",
             "related_to": " Chelsea vs Aston Villa "
         },
