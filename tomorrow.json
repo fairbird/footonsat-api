@@ -37,6 +37,24 @@
             "related_to": " Sporting Braga U-23 vs Estrela U-23 "
         },
         {
+            "compet": "Portuguese Liga Next Gen - Week 16",
+            "match": " Farense U-23 vs Penafiel U-23 ",
+            "flags": {
+                "team1": "portugal",
+                "team2": "portugal"
+            },
+            "time": "11:00",
+            "date": "2026-12-22"
+        },
+        {
+            "channel": "Canal 11📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.canal11.pt/",
+            "related_to": " Farense U-23 vs Penafiel U-23 "
+        },
+        {
             "compet": "Türkiye Cup - 5th Round",
             "match": " Konyaspor vs Umraniyespor ",
             "flags": {
@@ -67,6 +85,14 @@
             "sat": "Eutelsat 7C 7.0°e",
             "freq": "11637 H 30000 - 5/6",
             "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Konyaspor vs Umraniyespor "
+        },
+        {
+            "channel": "Sport+ Qazaqstan",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "10720 H 30000 - 3/4",
+            "encry": "MPEG-4 NDS",
             "link": "",
             "related_to": " Konyaspor vs Umraniyespor "
         },
@@ -200,24 +226,6 @@
         },
         {
             "compet": "Portuguese Liga Next Gen - Week 16",
-            "match": " Farense U-23 vs Penafiel U-23 ",
-            "flags": {
-                "team1": "portugal",
-                "team2": "portugal"
-            },
-            "time": "15:00",
-            "date": "2026-12-22"
-        },
-        {
-            "channel": "Canal 11📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.canal11.pt/",
-            "related_to": " Farense U-23 vs Penafiel U-23 "
-        },
-        {
-            "compet": "Portuguese Liga Next Gen - Week 16",
             "match": " Gil Vicente U-23 vs Benfica U-23 ",
             "flags": {
                 "team1": "portugal",
@@ -317,26 +325,26 @@
             "date": "2026-12-22"
         },
         {
-            "channel": "A Spor Türkiye HD",
+            "channel": "A Haber HD",
             "sat": "Turksat 4A 42.0°e",
-            "freq": "12053 H 27500 - 5/6",
+            "freq": "12207 H 27500 - 3/4",
             "encry": "Free To Air HD",
             "link": "",
             "related_to": " Adana 01 FK vs Amedspor "
         },
         {
-            "channel": "A Spor Türkiye HD",
-            "sat": "Eutelsat 7C 7.0°e",
-            "freq": "10845 H 30000 - 5/6",
-            "encry": "MPEG-4 Irdeto",
+            "channel": "A Haber HD",
+            "sat": "Turksat 4A 42.0°e",
+            "freq": "11883 V 07500 - 2/3",
+            "encry": "Free To Air HD",
             "link": "",
             "related_to": " Adana 01 FK vs Amedspor "
         },
         {
-            "channel": "A Spor Türkiye HD",
-            "sat": "Eutelsat 7C 7.0°e",
-            "freq": "11637 H 30000 - 5/6",
-            "encry": "HD Irdeto",
+            "channel": "Sport+ Qazaqstan",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "10720 H 30000 - 3/4",
+            "encry": "MPEG-4 NDS",
             "link": "",
             "related_to": " Adana 01 FK vs Amedspor "
         },
@@ -419,6 +427,22 @@
             "related_to": " Istanbul Basaksehir vs Bursaspor "
         },
         {
+            "channel": "SportKlub 5 Slovenija",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Istanbul Basaksehir vs Bursaspor "
+        },
+        {
+            "channel": "SportKlub 9 Hrvatska",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Istanbul Basaksehir vs Bursaspor "
+        },
+        {
             "compet": "Türkiye Cup - 5th Round",
             "match": " Fenerbahçe vs 24 Erzincanspor ",
             "flags": {
@@ -445,10 +469,42 @@
             "related_to": " Fenerbahçe vs 24 Erzincanspor "
         },
         {
+            "channel": "Sport TV 2 Azerbaijan",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Fenerbahçe vs 24 Erzincanspor "
+        },
+        {
+            "channel": "Sport+ Qazaqstan",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "10720 H 30000 - 3/4",
+            "encry": "MPEG-4 NDS",
+            "link": "",
+            "related_to": " Fenerbahçe vs 24 Erzincanspor "
+        },
+        {
             "channel": "Sportdigital FUSSBALL HD",
             "sat": "Astra 1L 19.2°e",
             "freq": "11186 V 22000 - 2/3",
             "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Fenerbahçe vs 24 Erzincanspor "
+        },
+        {
+            "channel": "SportKlub 3 Slovenija",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11231 V 42000 - 5/6",
+            "encry": "MPEG-4 NDS",
+            "link": "",
+            "related_to": " Fenerbahçe vs 24 Erzincanspor "
+        },
+        {
+            "channel": "SportKlub 6 Hrvatska",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
             "link": "",
             "related_to": " Fenerbahçe vs 24 Erzincanspor "
         },
@@ -703,6 +759,48 @@
             "related_to": " Wycombe Wanderers vs Arsenal U-21 "
         },
         {
+            "compet": "Algerian Ligue 1 - Week 13",
+            "match": " CR Belouizdad vs JS Kabylie ",
+            "flags": {
+                "team1": "algeria",
+                "team2": "algeria"
+            },
+            "time": "19:00",
+            "date": "2026-12-22"
+        },
+        {
+            "channel": "TV6 Algérie HD",
+            "sat": "Eutelsat 7 West A 7.0°w",
+            "freq": "11680 H 27500 - 2/3",
+            "encry": "Free To Air HD",
+            "link": "",
+            "related_to": " CR Belouizdad vs JS Kabylie "
+        },
+        {
+            "channel": "TV6 Algérie HD",
+            "sat": "SES 4 22.0°w",
+            "freq": "12674 H 20740 - 3/4",
+            "encry": "Free To Air",
+            "link": "",
+            "related_to": " CR Belouizdad vs JS Kabylie "
+        },
+        {
+            "channel": "TV6 Algérie HD",
+            "sat": "Alcomsat 1 24.8°w",
+            "freq": "12160 H 30000 - 2/3",
+            "encry": "Free To Air HD",
+            "link": "",
+            "related_to": " CR Belouizdad vs JS Kabylie "
+        },
+        {
+            "channel": "TV6 Algérie HD",
+            "sat": "Alcomsat 1 24.8°w",
+            "freq": "12230 H 15910 - 3/4",
+            "encry": "Free To Air",
+            "link": "",
+            "related_to": " CR Belouizdad vs JS Kabylie "
+        },
+        {
             "compet": "Cymru Premier - Week 19",
             "match": " Caernarfon Town vs Haverfordwest ",
             "flags": {
@@ -853,10 +951,26 @@
             "related_to": " Inter Milan vs Lazio "
         },
         {
+            "channel": "CBS Sports Network USA",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Inter Milan vs Lazio "
+        },
+        {
             "channel": "Cytavision Sports 4 HD",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "",
+            "link": "",
+            "related_to": " Inter Milan vs Lazio "
+        },
+        {
+            "channel": "DAZN 1 Bar Deutsch HD",
+            "sat": "Astra 1N 19.2°e",
+            "freq": "12070 H 27500 - 9/10",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Inter Milan vs Lazio "
         },
@@ -922,6 +1036,14 @@
             "freq": "0000",
             "encry": "LiveOnSat.com",
             "link": "",
+            "related_to": " Inter Milan vs Lazio "
+        },
+        {
+            "channel": "Fubo Sports USA📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://www.fubosportsnetwork.com/",
             "related_to": " Inter Milan vs Lazio "
         },
         {
@@ -1125,6 +1247,54 @@
             "related_to": " Inter Milan vs Lazio "
         },
         {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "AzerSpace 2 45.0°e",
+            "freq": "12600 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Inter Milan vs Lazio "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Inter Milan vs Lazio "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12309 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Inter Milan vs Lazio "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12524 H 30000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Inter Milan vs Lazio "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "12673 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Inter Milan vs Lazio "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "BulgariaSat 1 1.9°e",
+            "freq": "12092 V 30000 - 2/3",
+            "encry": "HD Bulcrypt",
+            "link": "",
+            "related_to": " Inter Milan vs Lazio "
+        },
+        {
             "channel": "Megogo Futbol 1📺",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -1245,6 +1415,14 @@
             "related_to": " Inter Milan vs Lazio "
         },
         {
+            "channel": "Sport TV Azerbaijan",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Inter Milan vs Lazio "
+        },
+        {
             "channel": "Sport TV3 Portugal HD",
             "sat": "Hispasat 30W-5 30.0°w",
             "freq": "12246 H 27500 - 3/4",
@@ -1335,6 +1513,14 @@
             "related_to": " Sporting Lisbon vs Estoril "
         },
         {
+            "channel": "beIN Connect USA 📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://connect-us.beinsports.com/",
+            "related_to": " Sporting Lisbon vs Estoril "
+        },
+        {
             "channel": "beIN Sports France 6 HD max",
             "sat": "Astra 1M 19.2°e",
             "freq": "11856 V 29700 - 2/3",
@@ -1347,6 +1533,30 @@
             "sat": "Eutelsat 5 West A 5.0°w",
             "freq": "11679 V 29950 - 3/4",
             "encry": "MPEG-4 Viaccess",
+            "link": "",
+            "related_to": " Sporting Lisbon vs Estoril "
+        },
+        {
+            "channel": "beIN Sports US 3",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Sporting Lisbon vs Estoril "
+        },
+        {
+            "channel": "beIN Sports US Español",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Sporting Lisbon vs Estoril "
+        },
+        {
+            "channel": "beIN Sports US HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
             "link": "",
             "related_to": " Sporting Lisbon vs Estoril "
         },
@@ -1368,6 +1578,14 @@
         },
         {
             "channel": "DAZN Deutsch",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Sporting Lisbon vs Estoril "
+        },
+        {
+            "channel": "DAZN Italia",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "LiveOnSat.com",
@@ -1515,6 +1733,30 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "",
+            "link": "",
+            "related_to": " Sporting Lisbon vs Estoril "
+        },
+        {
+            "channel": "Q Sport League HD",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "10720 H 30000 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Sporting Lisbon vs Estoril "
+        },
+        {
+            "channel": "Q Sport League HD",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "12719 V 45000 - 3/4",
+            "encry": "MPEG-4 Irdeto",
+            "link": "",
+            "related_to": " Sporting Lisbon vs Estoril "
+        },
+        {
+            "channel": "Sport 1 Lithuania HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
             "link": "",
             "related_to": " Sporting Lisbon vs Estoril "
         },
