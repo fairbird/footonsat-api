@@ -1969,12 +1969,56 @@
             "related_to": " Denver Nuggets vs New York Knicks "
         },
         {
+            "channel": "Sport TV3 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12246 H 27500 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Denver Nuggets vs New York Knicks "
+        },
+        {
             "channel": "TVP Sport Polska HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "10834 V 27500 - 3/4",
             "encry": "HD Viaccess",
             "link": "",
             "related_to": " Denver Nuggets vs New York Knicks "
+        },
+        {
+            "compet": "NBA Regular Season",
+            "match": " Toronto Raptors vs Los Angeles Lakers ",
+            "flags": {
+                "team1": "asonba",
+                "team2": "assocnba"
+            },
+            "time": "00:00",
+            "date": "2027-01-04"
+        },
+        {
+            "channel": "Sport TV1 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12246 H 27500 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Toronto Raptors vs Los Angeles Lakers "
+        },
+        {
+            "compet": "NBA Regular Season",
+            "match": " Phoenix Suns vs Boston Celtics ",
+            "flags": {
+                "team1": "assocnba",
+                "team2": "assocnba"
+            },
+            "time": "02:00",
+            "date": "2027-01-05"
+        },
+        {
+            "channel": "Sport TV1 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12246 H 27500 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Phoenix Suns vs Boston Celtics "
         }
     ]
 }
