@@ -753,6 +753,14 @@
             "date": "2027-01-23"
         },
         {
+            "channel": "ESPN 2 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11856 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Ajax vs Telstar "
+        },
+        {
             "channel": "ESPN Extra Nederland",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -769,6 +777,14 @@
             },
             "time": "19:00",
             "date": "2027-01-23"
+        },
+        {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Twente vs Heerenveen "
         },
         {
             "channel": "ESPN Extra Nederland",
@@ -789,6 +805,14 @@
             "date": "2027-01-24"
         },
         {
+            "channel": "ESPN 2 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11856 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Go Ahead Eagles vs Cambuur-Leeuwarden "
+        },
+        {
             "channel": "ESPN Extra Nederland",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -807,6 +831,14 @@
             "date": "2027-01-24"
         },
         {
+            "channel": "ESPN 1 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11739 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Sparta Rotterdam vs Groningen "
+        },
+        {
             "channel": "ESPN Extra Nederland",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -821,8 +853,16 @@
                 "team1": "holland",
                 "team2": "holland"
             },
-            "time": "13:30",
+            "time": "15:45",
             "date": "2027-01-24"
+        },
+        {
+            "channel": "ESPN 2 Nederland HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "11856 V 29900 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " NEC Nijmegen vs Willem II "
         },
         {
             "channel": "ESPN Extra Nederland",
@@ -1002,7 +1042,7 @@
                 "team2": "holland"
             },
             "time": "17:45",
-            "date": "2027-02-06"
+            "date": "2027-02-05"
         },
         {
             "channel": "ESPN Extra Nederland",
@@ -1011,6 +1051,96 @@
             "encry": "",
             "link": "",
             "related_to": " Twente vs Sparta Rotterdam "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 15",
+            "match": " ADO Den Haag vs Excelsior ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "20:00",
+            "date": "2027-02-05"
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " ADO Den Haag vs Excelsior "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 20",
+            "match": " Feyenoord vs PEC Zwolle ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "13:30",
+            "date": "2027-02-07"
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Feyenoord vs PEC Zwolle "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 20",
+            "match": " AZ Alkmaar vs Utrecht ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "15:45",
+            "date": "2027-02-07"
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " AZ Alkmaar vs Utrecht "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 23",
+            "match": " NEC Nijmegen vs Sparta Rotterdam ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "19:00",
+            "date": "2027-02-09"
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " NEC Nijmegen vs Sparta Rotterdam "
+        },
+        {
+            "compet": "Dutch Eredivisie - Week 20",
+            "match": " PSV Eindhoven vs ADO Den Haag ",
+            "flags": {
+                "team1": "holland",
+                "team2": "holland"
+            },
+            "time": "19:00",
+            "date": "2027-02-10"
+        },
+        {
+            "channel": "ESPN Extra Nederland",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " PSV Eindhoven vs ADO Den Haag "
         }
     ]
 }
