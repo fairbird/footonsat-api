@@ -781,6 +781,22 @@
             "related_to": " NEOM SC vs Al Ahli "
         },
         {
+            "channel": "Thmanyah 2 HD",
+            "sat": "Badr 8 26.0°e",
+            "freq": "11919 H 27500 - 3/4",
+            "encry": "Free To Air HD",
+            "link": "",
+            "related_to": " NEOM SC vs Al Ahli "
+        },
+        {
+            "channel": "Thmanyah 2 HD",
+            "sat": "Eutelsat 7 West A 7.0°w",
+            "freq": "12360 V 27500 - 3/4",
+            "encry": "Free To Air HD",
+            "link": "",
+            "related_to": " NEOM SC vs Al Ahli "
+        },
+        {
             "channel": "Thmanyah KSA",
             "sat": "Download APP 0.0°",
             "freq": "0000 0",
@@ -1349,6 +1365,14 @@
             "date": "2027-01-01"
         },
         {
+            "channel": "CBS Sports Network USA",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Bristol City vs West Ham United "
+        },
+        {
             "channel": "Paramount+ USA",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -1490,14 +1514,6 @@
             "channel": "Sky Sports+ TV HD",
             "sat": "Astra 2F 28.2°e",
             "freq": "12148 H 27500 - 2/3",
-            "encry": "VideoGuard",
-            "link": "",
-            "related_to": " West Bromwich Albion vs Stoke City "
-        },
-        {
-            "channel": "TNT Sports 8",
-            "sat": "Astra 2G 28.2°e",
-            "freq": "11597 V 22000 - 5/6",
             "encry": "VideoGuard",
             "link": "",
             "related_to": " West Bromwich Albion vs Stoke City "
@@ -2328,24 +2344,6 @@
         },
         {
             "compet": "English League One - Week 23",
-            "match": " Blackpool vs Doncaster Rovers ",
-            "flags": {
-                "team1": "england",
-                "team2": "england"
-            },
-            "time": "15:00",
-            "date": "2027-01-01"
-        },
-        {
-            "channel": "Sky Sports+",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Blackpool vs Doncaster Rovers "
-        },
-        {
-            "compet": "English League One - Week 23",
             "match": " Bromley vs Stevenage ",
             "flags": {
                 "team1": "england",
@@ -2435,6 +2433,24 @@
             "related_to": " Wycombe Wanderers vs Leicester City "
         },
         {
+            "compet": "English League One - Week 23",
+            "match": " Blackpool vs Doncaster Rovers ",
+            "flags": {
+                "team1": "england",
+                "team2": "england"
+            },
+            "time": "15:10",
+            "date": "2027-01-01"
+        },
+        {
+            "channel": "Sky Sports+",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Blackpool vs Doncaster Rovers "
+        },
+        {
             "compet": "Saudi Pro League - Week 17",
             "match": " Al Nassr vs Al Hilal ",
             "flags": {
@@ -2501,6 +2517,14 @@
             "related_to": " Al Nassr vs Al Hilal "
         },
         {
+            "channel": "FanCode India📺",
+            "sat": "Download APP 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.fancode.com/rugby/schedule/upcoming",
+            "related_to": " Al Nassr vs Al Hilal "
+        },
+        {
             "channel": "Fast Sports TV Armenia 📺",
             "sat": "Eutelsat 70B 70.5°e",
             "freq": "11050 H 20030 - 1/2",
@@ -2530,6 +2554,14 @@
             "freq": "11837 V 30000 - 2/3",
             "encry": "Free To Air HD",
             "link": "",
+            "related_to": " Al Nassr vs Al Hilal "
+        },
+        {
+            "channel": "KIJK📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "https://www.kijk.nl/programmas/uefa-conference-league",
             "related_to": " Al Nassr vs Al Hilal "
         },
         {
@@ -2645,6 +2677,14 @@
             "related_to": " Al Nassr vs Al Hilal "
         },
         {
+            "channel": "OneFootball📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://onefootball.com/en/matches",
+            "related_to": " Al Nassr vs Al Hilal "
+        },
+        {
             "channel": "Persiana Sport HD",
             "sat": "MonacoSat 52.0°e",
             "freq": "10804 H 27500 - 2/3",
@@ -2745,6 +2785,14 @@
             "sat": "Eutelsat 36D 35.9°e",
             "freq": "11650 V 10000 - 2/3",
             "encry": "HD TrophyAccess",
+            "link": "",
+            "related_to": " Al Nassr vs Al Hilal "
+        },
+        {
+            "channel": "Solh TV",
+            "sat": "MonacoSat 52.0°e",
+            "freq": "10845 V 27500 - 2/3",
+            "encry": "FTA (MPEG-4)",
             "link": "",
             "related_to": " Al Nassr vs Al Hilal "
         },
@@ -2857,6 +2905,30 @@
             "sat": "Amos 3 4.0°w",
             "freq": "11389 H 30000 - 3/4",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " Al Nassr vs Al Hilal "
+        },
+        {
+            "channel": "ST World Football HD",
+            "sat": "Eutelsat 10B 10.0°e",
+            "freq": "3736 R 07307 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Al Nassr vs Al Hilal "
+        },
+        {
+            "channel": "ST World Football HD",
+            "sat": "Thor 6 5.0°e",
+            "freq": "12418 H 27500 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Al Nassr vs Al Hilal "
+        },
+        {
+            "channel": "ST World Football HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "4171 R 30000 - 3/4",
+            "encry": "Conax",
             "link": "",
             "related_to": " Al Nassr vs Al Hilal "
         },
@@ -3169,6 +3241,14 @@
             "related_to": " Burnley vs Sheffield United "
         },
         {
+            "channel": "Net4+ Sport📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://arena4plus.network4.hu/",
+            "related_to": " Burnley vs Sheffield United "
+        },
+        {
             "channel": "Nova Sport 4 Czech HD",
             "sat": "Astra 3B 23.5°e",
             "freq": "11934 V 27500 - 3/4",
@@ -3453,6 +3533,14 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Burnley vs Sheffield United "
+        },
+        {
+            "channel": "ViaPlay TV Nederland HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
             "link": "",
             "related_to": " Burnley vs Sheffield United "
         },
@@ -3792,6 +3880,14 @@
             "freq": "0000 0",
             "encry": "",
             "link": "https://www.monomax.me/premierleague",
+            "related_to": " Leeds United vs Everton "
+        },
+        {
+            "channel": "Net4+ Sport📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://arena4plus.network4.hu/",
             "related_to": " Leeds United vs Everton "
         },
         {
@@ -4175,6 +4271,14 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
             "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Leeds United vs Everton "
+        },
+        {
+            "channel": "ViaPlay TV Nederland HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
             "link": "",
             "related_to": " Leeds United vs Everton "
         },
