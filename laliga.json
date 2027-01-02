@@ -14,7 +14,7 @@
             "channel": "Arena M3 Premium MKD HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12246 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Rayo Vallecano vs Atlético Madrid "
         },
@@ -30,7 +30,7 @@
             "channel": "Arena Premium 3 Srbija HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12422 H 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Rayo Vallecano vs Atlético Madrid "
         },
@@ -182,7 +182,7 @@
             "channel": "DAZN LaLiga HD",
             "sat": "Astra 1L 19.2°e",
             "freq": "11038 V 22000 - 5/6",
-            "encry": "NagraVision",
+            "encry": "Seca",
             "link": "",
             "related_to": " Rayo Vallecano vs Atlético Madrid "
         },
@@ -357,16 +357,16 @@
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
             "link": "",
             "related_to": " Rayo Vallecano vs Atlético Madrid "
         },
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11785 R 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Rayo Vallecano vs Atlético Madrid "
         },
@@ -382,7 +382,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "AzerSpace 2 45.0°e",
             "freq": "11475 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Rayo Vallecano vs Atlético Madrid "
         },
@@ -414,7 +414,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12713 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Rayo Vallecano vs Atlético Madrid "
         },
@@ -478,7 +478,7 @@
             "channel": "S Sport 1 Türkiye HD",
             "sat": "Turksat 4A 42.0°e",
             "freq": "12188 V 27500 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Rayo Vallecano vs Atlético Madrid "
         },
@@ -508,14 +508,6 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Rayo Vallecano vs Atlético Madrid "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "11785 H 28000 - 7/8",
             "encry": "NagraVision",
@@ -524,9 +516,9 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Amos 3 4.0°w",
-            "freq": "11258 H 30000 - 3/4",
-            "encry": "HD Conax",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Rayo Vallecano vs Atlético Madrid "
         },
@@ -535,6 +527,14 @@
             "sat": "Amos 3 4.0°w",
             "freq": "10806 V 30000 - 3/4",
             "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Rayo Vallecano vs Atlético Madrid "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Rayo Vallecano vs Atlético Madrid "
         },
@@ -614,7 +614,7 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Rayo Vallecano vs Atlético Madrid "
         },
@@ -632,7 +632,7 @@
             "channel": "Arena M3 Premium MKD HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12246 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
@@ -648,7 +648,7 @@
             "channel": "Arena Premium 3 Srbija HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12422 H 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
@@ -783,16 +783,16 @@
         {
             "channel": "DAZN LaLiga 2 HD",
             "sat": "Astra 1M 19.2°e",
-            "freq": "10758 V 22000 - 2/3",
-            "encry": "HD NagraVision",
+            "freq": "10788 V 22000 - 5/6",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
         {
             "channel": "DAZN LaLiga 2 HD",
             "sat": "Astra 1M 19.2°e",
-            "freq": "10788 V 22000 - 5/6",
-            "encry": "Seca",
+            "freq": "10758 V 22000 - 2/3",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
@@ -853,14 +853,6 @@
             "related_to": " Levante vs Valencia "
         },
         {
-            "channel": "Disney+ UK",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Levante vs Valencia "
-        },
-        {
             "channel": "ESPN+ USA",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -897,14 +889,6 @@
             "sat": "Astra 1M 19.2°e",
             "freq": "10818 V 22000 - 2/3",
             "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Levante vs Valencia "
-        },
-        {
-            "channel": "LaLiga TV UK",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
@@ -959,16 +943,16 @@
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11785 R 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
@@ -984,7 +968,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "AzerSpace 2 45.0°e",
             "freq": "11475 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
@@ -1016,7 +1000,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12713 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
@@ -1080,7 +1064,7 @@
             "channel": "S Sport 1 Türkiye HD",
             "sat": "Turksat 4A 42.0°e",
             "freq": "12188 V 27500 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
@@ -1110,14 +1094,6 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Levante vs Valencia "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "11785 H 28000 - 7/8",
             "encry": "NagraVision",
@@ -1126,9 +1102,9 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Amos 3 4.0°w",
-            "freq": "11258 H 30000 - 3/4",
-            "encry": "HD Conax",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
@@ -1137,6 +1113,14 @@
             "sat": "Amos 3 4.0°w",
             "freq": "10806 V 30000 - 3/4",
             "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Levante vs Valencia "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Levante vs Valencia "
         },
@@ -1226,7 +1210,7 @@
             "channel": "Arena M3 Premium MKD HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12246 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Real Sociedad vs Osasuna "
         },
@@ -1242,7 +1226,7 @@
             "channel": "Arena Premium 3 Srbija HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12422 H 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Real Sociedad vs Osasuna "
         },
@@ -1545,16 +1529,16 @@
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
             "link": "",
             "related_to": " Real Sociedad vs Osasuna "
         },
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11785 R 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Real Sociedad vs Osasuna "
         },
@@ -1570,7 +1554,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "AzerSpace 2 45.0°e",
             "freq": "11475 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Real Sociedad vs Osasuna "
         },
@@ -1602,7 +1586,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12713 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Real Sociedad vs Osasuna "
         },
@@ -1666,7 +1650,7 @@
             "channel": "S Sport 1 Türkiye HD",
             "sat": "Turksat 4A 42.0°e",
             "freq": "12188 V 27500 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Real Sociedad vs Osasuna "
         },
@@ -1720,14 +1704,6 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Real Sociedad vs Osasuna "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "11785 H 28000 - 7/8",
             "encry": "NagraVision",
@@ -1736,9 +1712,9 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Amos 3 4.0°w",
-            "freq": "11258 H 30000 - 3/4",
-            "encry": "HD Conax",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Real Sociedad vs Osasuna "
         },
@@ -1747,6 +1723,14 @@
             "sat": "Amos 3 4.0°w",
             "freq": "10806 V 30000 - 3/4",
             "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Real Sociedad vs Osasuna "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Real Sociedad vs Osasuna "
         },
@@ -1826,7 +1810,7 @@
             "channel": "Ziggo Sport 2",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "encry": "MPEG-4 Nagra",
             "link": "",
             "related_to": " Real Sociedad vs Osasuna "
         },
@@ -1844,7 +1828,7 @@
             "channel": "Arena M1 Premium MKD HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12246 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -1852,7 +1836,7 @@
             "channel": "Arena Premium 1 Srbija HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12402 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -1916,7 +1900,7 @@
             "channel": "beIN Sports MENA French 2 HD",
             "sat": "Eshail 2 25.5°e",
             "freq": "10850 H 27500 - 2/3",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -2219,16 +2203,16 @@
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11785 R 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -2243,7 +2227,7 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Yamal 401 90.0°e",
-            "freq": "3786 R 15284 - 3/4",
+            "freq": "4064 R 15282 - 3/4",
             "encry": "MPEG-4 GoSTcrypt",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
@@ -2259,7 +2243,7 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Yamal 401 90.0°e",
-            "freq": "4064 R 15282 - 3/4",
+            "freq": "3786 R 15284 - 3/4",
             "encry": "MPEG-4 GoSTcrypt",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
@@ -2268,7 +2252,7 @@
             "channel": "MATCH! Russia HD",
             "sat": "ABS 2A 75.0°e",
             "freq": "11860 V 45000 - 2/3",
-            "encry": "HD DRE-Crypt",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -2283,16 +2267,16 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Express AT2 56.0°e",
-            "freq": "12476 R 27500 - 5/6",
-            "encry": "HD Viaccess",
+            "freq": "12169 R 27500 - 5/6",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
         {
             "channel": "MATCH! Russia HD",
             "sat": "Express AT2 56.0°e",
-            "freq": "12169 R 27500 - 5/6",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "12476 R 27500 - 5/6",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -2339,16 +2323,16 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11766 L 27500 - 3/4",
-            "encry": "HD DRE-Crypt",
+            "freq": "12015 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
         {
             "channel": "MATCH! Russia HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "12015 R 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "freq": "11766 L 27500 - 3/4",
+            "encry": "HD Exset",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -2356,7 +2340,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "AzerSpace 2 45.0°e",
             "freq": "11475 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -2388,7 +2372,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12713 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -2468,7 +2452,7 @@
             "channel": "S Sport 1 Türkiye HD",
             "sat": "Turksat 4A 42.0°e",
             "freq": "12188 V 27500 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -2505,6 +2489,14 @@
             "related_to": " Espanyol vs Barcelona "
         },
         {
+            "channel": "Sport TV Azerbaijan",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Espanyol vs Barcelona "
+        },
+        {
             "channel": "SportKlub 1 Hrvatska HD",
             "sat": "Eutelsat 16A 16.0°e",
             "freq": "11471 H 30000 - 3/4",
@@ -2522,14 +2514,6 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Espanyol vs Barcelona "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "11785 H 28000 - 7/8",
             "encry": "NagraVision",
@@ -2538,9 +2522,9 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Amos 3 4.0°w",
-            "freq": "11258 H 30000 - 3/4",
-            "encry": "HD Conax",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -2549,6 +2533,14 @@
             "sat": "Amos 3 4.0°w",
             "freq": "10806 V 30000 - 3/4",
             "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Espanyol vs Barcelona "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -2612,7 +2604,7 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Espanyol vs Barcelona "
         },
@@ -2630,7 +2622,7 @@
             "channel": "Arena M3 Premium MKD HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12246 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Villarreal vs Sevilla "
         },
@@ -2646,7 +2638,7 @@
             "channel": "Arena Premium 3 Srbija HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12422 H 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Villarreal vs Sevilla "
         },
@@ -2957,16 +2949,16 @@
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
             "link": "",
             "related_to": " Villarreal vs Sevilla "
         },
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11785 R 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Villarreal vs Sevilla "
         },
@@ -2982,7 +2974,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "AzerSpace 2 45.0°e",
             "freq": "11475 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Villarreal vs Sevilla "
         },
@@ -3014,7 +3006,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12713 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Villarreal vs Sevilla "
         },
@@ -3062,7 +3054,7 @@
             "channel": "S Sport 1 Türkiye HD",
             "sat": "Turksat 4A 42.0°e",
             "freq": "12188 V 27500 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Villarreal vs Sevilla "
         },
@@ -3116,14 +3108,6 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Villarreal vs Sevilla "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "11785 H 28000 - 7/8",
             "encry": "NagraVision",
@@ -3132,9 +3116,9 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Amos 3 4.0°w",
-            "freq": "11258 H 30000 - 3/4",
-            "encry": "HD Conax",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Villarreal vs Sevilla "
         },
@@ -3143,6 +3127,14 @@
             "sat": "Amos 3 4.0°w",
             "freq": "10806 V 30000 - 3/4",
             "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Villarreal vs Sevilla "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Villarreal vs Sevilla "
         },
@@ -3240,7 +3232,7 @@
             "channel": "Arena M3 Premium MKD HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12246 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
@@ -3256,7 +3248,7 @@
             "channel": "Arena Premium 3 Srbija HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12422 H 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
@@ -3615,16 +3607,16 @@
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11785 R 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
@@ -3639,7 +3631,7 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Yamal 401 90.0°e",
-            "freq": "3786 R 15284 - 3/4",
+            "freq": "4064 R 15282 - 3/4",
             "encry": "MPEG-4 GoSTcrypt",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
@@ -3655,7 +3647,7 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Yamal 401 90.0°e",
-            "freq": "4064 R 15282 - 3/4",
+            "freq": "3786 R 15284 - 3/4",
             "encry": "MPEG-4 GoSTcrypt",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
@@ -3664,7 +3656,7 @@
             "channel": "MATCH! Russia HD",
             "sat": "ABS 2A 75.0°e",
             "freq": "11860 V 45000 - 2/3",
-            "encry": "HD DRE-Crypt",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
@@ -3679,16 +3671,16 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Express AT2 56.0°e",
-            "freq": "12476 R 27500 - 5/6",
-            "encry": "HD Viaccess",
+            "freq": "12169 R 27500 - 5/6",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
         {
             "channel": "MATCH! Russia HD",
             "sat": "Express AT2 56.0°e",
-            "freq": "12169 R 27500 - 5/6",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "12476 R 27500 - 5/6",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
@@ -3735,16 +3727,16 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11766 L 27500 - 3/4",
-            "encry": "HD DRE-Crypt",
+            "freq": "12015 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
         {
             "channel": "MATCH! Russia HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "12015 R 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "freq": "11766 L 27500 - 3/4",
+            "encry": "HD Exset",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
@@ -3752,7 +3744,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "AzerSpace 2 45.0°e",
             "freq": "11475 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
@@ -3784,7 +3776,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12713 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
@@ -3848,7 +3840,7 @@
             "channel": "S Sport 1 Türkiye HD",
             "sat": "Turksat 4A 42.0°e",
             "freq": "12188 V 27500 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
@@ -3885,6 +3877,14 @@
             "related_to": " Real Madrid vs Getafe "
         },
         {
+            "channel": "Sport TV Azerbaijan",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Real Madrid vs Getafe "
+        },
+        {
             "channel": "SportKlub 1 Hrvatska HD",
             "sat": "Eutelsat 16A 16.0°e",
             "freq": "11471 H 30000 - 3/4",
@@ -3902,14 +3902,6 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Real Madrid vs Getafe "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "11785 H 28000 - 7/8",
             "encry": "NagraVision",
@@ -3918,9 +3910,9 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Amos 3 4.0°w",
-            "freq": "11258 H 30000 - 3/4",
-            "encry": "HD Conax",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
@@ -3929,6 +3921,14 @@
             "sat": "Amos 3 4.0°w",
             "freq": "10806 V 30000 - 3/4",
             "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Real Madrid vs Getafe "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
         },
@@ -4008,779 +4008,9 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Real Madrid vs Getafe "
-        },
-        {
-            "compet": "Spanish La Liga (Primera) - Week 18",
-            "match": " Racing Santander vs Athletic Bilbao ",
-            "flags": {
-                "team1": "spain",
-                "team2": "spain"
-            },
-            "time": "17:30",
-            "date": "2027-01-03"
-        },
-        {
-            "channel": "Arena M3 Premium MKD HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12246 V 30000 - 3/4",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Arena Premium 3 BiH HD",
-            "sat": "Astra 3B 23.5°e",
-            "freq": "0000 0",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Arena Premium 3 Srbija HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12422 H 30000 - 3/4",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Arena Premium 3 Srbija HD",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "10721 H 30000 - 3/4",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "beIN Sports 1 HD",
-            "sat": "Measat 3b 91.5°e",
-            "freq": "11142 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "beIN Sports 1 HD",
-            "sat": "Measat 3b 91.5°e",
-            "freq": "10812 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "beIN Sports Australia 2 HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "beIN Sports MENA 6 HD",
-            "sat": "Eshail 2 25.5°e",
-            "freq": "10810 V 27500 - 2/3",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "beIN Sports MENA 6 HD",
-            "sat": "Eutelsat 8 West B 8.0°w",
-            "freq": "11054 H 27500 - 2/3",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Canal+ Sport 6 Polska HD",
-            "sat": "Hotbird 13G 13.0°e",
-            "freq": "11449 H 27500 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Cytavision Sports 8 HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "DAZN 2 Portugal HD",
-            "sat": "Hispasat 30W-5 30.0°w",
-            "freq": "12246 H 27500 - 3/4",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "DAZN Belgium📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.dazn.com/en-BE/",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "DAZN Deutsch",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "DAZN España",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "DAZN España HD FTA",
-            "sat": "Download APP 0.0°",
-            "freq": "0000 - -",
-            "encry": "Free To Air",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "DAZN France",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "DAZN Italia",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "DAZN Japan",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "DAZN Portugal",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Digi Sport 2 Romania HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Digi Sport 2 Romania HD",
-            "sat": "Intelsat 10-02 1.0°w",
-            "freq": "12687 H 27500 - 3/4",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Disney+ Danmark",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Disney+ France",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 -",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Disney+ Suomi",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 -",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Disney+ Sverige",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Disney+ UK",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "ESPN+ USA",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Fast Sports 1 Armenia📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://fasttv.am/tv-channels/fastsports1",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Fast Sports📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://fasttv.am/live-sports?sport_type=football",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Idman TV HD",
-            "sat": "AzerSpace 1 46.0°e",
-            "freq": "11175 H 30000 - 5/6",
-            "encry": "FTA (BISS)",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "LaLiga TV Bar HD",
-            "sat": "Astra 1M 19.2°e",
-            "freq": "10876 V 22000 - 5/6",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "LaLiga TV Bar HD",
-            "sat": "Astra 1M 19.2°e",
-            "freq": "10818 V 22000 - 2/3",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "M+ LaLiga 2 HD",
-            "sat": "Astra 1M 19.2°e",
-            "freq": "10788 V 22000 - 5/6",
-            "encry": "Seca",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "M+ LaLiga 2 HD",
-            "sat": "Astra 1M 19.2°e",
-            "freq": "10818 V 22000 - 2/3",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "M+ LaLiga 2 HDR",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Magenta Hellas Sport 4 League",
-            "sat": "Hotbird 13F 13.0°e",
-            "freq": "11823 H 27500 - 3/4",
-            "encry": "MPEG-4 Irdeto",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Magenta Hellas Sport 4 League",
-            "sat": "Eutelsat 9B 9.0°e",
-            "freq": "12475 H 27500 - 2/3",
-            "encry": "MPEG-4 NDS",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Futbol 3 HD",
-            "sat": "Horizons 2 84.8°e",
-            "freq": "11840 H 28800 - 2/3",
-            "encry": "MPEG-4 Conax",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Futbol 3 HD",
-            "sat": "ABS 2A 75.0°e",
-            "freq": "11920 V 45000 - 2/3",
-            "encry": "MPEG-4 Irdeto",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Futbol 3 HD",
-            "sat": "Express AT2 56.0°e",
-            "freq": "12476 R 27500 - 5/6",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Futbol 3 HD",
-            "sat": "Express AMU1 36.1°e",
-            "freq": "12380 L 27500 - 3/4",
-            "encry": "HD Exset",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Futbol 3 HD",
-            "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11785 R 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Futbol 3 HD",
-            "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Futbol 3 HD",
-            "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11823 R 27500 - 3/4",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Yamal 401 90.0°e",
-            "freq": "3786 R 15284 - 3/4",
-            "encry": "MPEG-4 GoSTcrypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Yamal 401 90.0°e",
-            "freq": "3688 R 15284 - 3/4",
-            "encry": "MPEG-4 GoSTcrypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Yamal 401 90.0°e",
-            "freq": "4064 R 15282 - 3/4",
-            "encry": "MPEG-4 GoSTcrypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "ABS 2A 75.0°e",
-            "freq": "11860 V 45000 - 2/3",
-            "encry": "HD DRE-Crypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Express AT2 56.0°e",
-            "freq": "12149 L 27500 - 3/4",
-            "encry": "MPEG-4 Exset",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Express AT2 56.0°e",
-            "freq": "12476 R 27500 - 5/6",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Express AT2 56.0°e",
-            "freq": "12169 R 27500 - 5/6",
-            "encry": "MPEG-4 DreCrypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Express AM6 53.0°e",
-            "freq": "10937 V 15284 - 3/4",
-            "encry": "MPEG-4 GoSTcrypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Yamal 601 49.0°e",
-            "freq": "3704 L 15284 - 3/4",
-            "encry": "MPEG-4 GoSTcrypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Express AM7 40.0°e",
-            "freq": "3665 L 15284 - 3/4",
-            "encry": "MPEG-4 GoSTcrypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Express AMU1 36.1°e",
-            "freq": "12380 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Express AMU1 36.1°e",
-            "freq": "12265 L 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11766 L 27500 - 3/4",
-            "encry": "HD DRE-Crypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MATCH! Russia HD",
-            "sat": "Eutelsat 36C 35.9°e",
-            "freq": "12015 R 27500 - 3/4",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MAX Sport 4 Bulgaria HD",
-            "sat": "AzerSpace 2 45.0°e",
-            "freq": "11475 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MAX Sport 4 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12117 H 30000 - 5/6",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MAX Sport 4 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12213 V 30000 - 7/8",
-            "encry": "Conax",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MAX Sport 4 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12565 H 30000 - 5/6",
-            "encry": "HD Bulcrypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MAX Sport 4 Bulgaria HD",
-            "sat": "Hotbird 13G 13.0°e",
-            "freq": "12713 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "MAX Sport 4 Bulgaria HD",
-            "sat": "BulgariaSat 1 1.9°e",
-            "freq": "12476 V 30000 - 2/3",
-            "encry": "HD Bulcrypt",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Premier Sports 1 Ireland HD",
-            "sat": "Astra 2F 28.2°e",
-            "freq": "12188 H 27500 - 2/3",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Premier Sports 1 UK HD",
-            "sat": "Astra 2G 28.2°e",
-            "freq": "11686 V 23000 - 2/3",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Premier Sports GB Player HD 📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.premiersports.com/fr/live-now-on-demand",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Prima Sport RO 1 HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12290 V 30000 - 3/4",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Prima Sport RO 1 HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12524 V 30000 - 7/8",
-            "encry": "Viaccess",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Prima Sport RO 1 HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11900 H 28000 - 5/6",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "S Sport 1 Türkiye HD",
-            "sat": "Turksat 4A 42.0°e",
-            "freq": "12188 V 27500 - 5/6",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "S Sport+ Streaming",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Setanta Sports 2 Eurasia HD",
-            "sat": "KazSat 3 58.5°e",
-            "freq": "12657 V 45000 - 3/4",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Setanta Sports 2 Eurasia HD",
-            "sat": "MonacoSat 52.0°e",
-            "freq": "10845 H 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Setanta Sports 2 Eurasia HD",
-            "sat": "Eutelsat 36D 35.9°e",
-            "freq": "11650 V 10000 - 2/3",
-            "encry": "HD TrophyAccess",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "SportKlub 1 Slovenija HD",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "11471 H 30000 - 3/4",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "SportKlub 2 Hrvatska",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "11678 V 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Sporty TV Africa HD",
-            "sat": "Express AMU1 36.1°e",
-            "freq": "12265 V 27500 - 2/3",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Sporty TV Africa HD",
-            "sat": "Astra 2F 28.2°e",
-            "freq": "12605 V 30000 - 5/6",
-            "encry": "Free To Air",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Sporty TV Africa HD",
-            "sat": "Astra 2G 28.2°e",
-            "freq": "11135 V 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Sporty TV Africa HD",
-            "sat": "Eutelsat 3B 3.1°e",
-            "freq": "3918 R 19630 - 3/4",
-            "encry": "MPEG-4 Conax",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11785 H 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Amos 3 4.0°w",
-            "freq": "11258 H 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Amos 3 4.0°w",
-            "freq": "10806 V 30000 - 3/4",
-            "encry": "MPEG-4 Conax",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "SuperSport 2 Albania HD",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "10845 H 30000 - 3/5",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "SuperSport LaLiga HD",
-            "sat": "Intelsat 20 68.5°e",
-            "freq": "11554 V 30000 - 2/3",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "SuperSport LaLiga HD",
-            "sat": "Intelsat 20 68.5°e",
-            "freq": "11594 V 27500 - 5/6",
-            "encry": "Irdeto",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "TSN Malta 4 HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "TV2 Play Norge📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://play.tv2.no/sport",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "TV2 Sport Premium HD",
-            "sat": "Thor 6 5.0°e",
-            "freq": "11385 V 30000 - 3/4",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "TV2 Sport Premium HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "10747 H 25000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "ViaPlay Norge HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
-        },
-        {
-            "channel": "Ziggo Sport 1 HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Racing Santander vs Athletic Bilbao "
         },
         {
             "compet": "Spanish La Liga (Primera) - Week 18",
@@ -5067,16 +4297,16 @@
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
             "link": "",
             "related_to": " Málaga vs Elche "
         },
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11785 R 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Málaga vs Elche "
         },
@@ -5092,7 +4322,7 @@
             "channel": "Prima Sport RO 3 HD",
             "sat": "Hellas Sat 3 39.0°e",
             "freq": "12606 V 30000 - 3/4",
-            "encry": "HD VideoGuard",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Málaga vs Elche "
         },
@@ -5123,16 +4353,16 @@
         {
             "channel": "SuperSport Football Plus HD",
             "sat": "Intelsat 20 68.5°e",
-            "freq": "11514 H 30000 - 2/3",
-            "encry": "HD Irdeto",
+            "freq": "10970 V 30000 - 5/6",
+            "encry": "Irdeto",
             "link": "",
             "related_to": " Málaga vs Elche "
         },
         {
             "channel": "SuperSport Football Plus HD",
             "sat": "Intelsat 20 68.5°e",
-            "freq": "10970 V 30000 - 5/6",
-            "encry": "Irdeto",
+            "freq": "11514 H 30000 - 2/3",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Málaga vs Elche "
         },
@@ -5167,6 +4397,776 @@
             "encry": "LiveOnSat.com",
             "link": "",
             "related_to": " Málaga vs Elche "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 18",
+            "match": " Racing Santander vs Athletic Bilbao ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "17:30",
+            "date": "2027-01-03"
+        },
+        {
+            "channel": "Arena M3 Premium MKD HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12246 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Arena Premium 3 BiH HD",
+            "sat": "Astra 3B 23.5°e",
+            "freq": "0000 0",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Arena Premium 3 Srbija HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12422 H 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Arena Premium 3 Srbija HD",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "10721 H 30000 - 3/4",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "beIN Sports 1 HD",
+            "sat": "Measat 3b 91.5°e",
+            "freq": "11142 V 30000 - 5/6",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "beIN Sports 1 HD",
+            "sat": "Measat 3b 91.5°e",
+            "freq": "10812 V 30000 - 5/6",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "beIN Sports Australia 2 HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "beIN Sports MENA 6 HD",
+            "sat": "Eshail 2 25.5°e",
+            "freq": "10810 V 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "beIN Sports MENA 6 HD",
+            "sat": "Eutelsat 8 West B 8.0°w",
+            "freq": "11054 H 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Canal+ Sport 6 Polska HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "11449 H 27500 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Cytavision Sports 8 HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "DAZN 2 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12246 H 27500 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "DAZN Belgium📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.dazn.com/en-BE/",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "DAZN Deutsch",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "DAZN España",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "DAZN España HD FTA",
+            "sat": "Download APP 0.0°",
+            "freq": "0000 - -",
+            "encry": "Free To Air",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "DAZN France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "DAZN Italia",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "DAZN Japan",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "DAZN Portugal",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Digi Sport 2 Romania HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11823 H 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Digi Sport 2 Romania HD",
+            "sat": "Intelsat 10-02 1.0°w",
+            "freq": "12687 H 27500 - 3/4",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Disney+ UK",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "ESPN+ USA",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Fast Sports 1 Armenia📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://fasttv.am/tv-channels/fastsports1",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Fast Sports📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://fasttv.am/live-sports?sport_type=football",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Idman TV HD",
+            "sat": "AzerSpace 1 46.0°e",
+            "freq": "11175 H 30000 - 5/6",
+            "encry": "FTA (BISS)",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "LaLiga TV Bar HD",
+            "sat": "Astra 1M 19.2°e",
+            "freq": "10876 V 22000 - 5/6",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "LaLiga TV Bar HD",
+            "sat": "Astra 1M 19.2°e",
+            "freq": "10818 V 22000 - 2/3",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "M+ LaLiga 2 HD",
+            "sat": "Astra 1M 19.2°e",
+            "freq": "10818 V 22000 - 2/3",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "M+ LaLiga 2 HD",
+            "sat": "Astra 1M 19.2°e",
+            "freq": "10788 V 22000 - 5/6",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "M+ LaLiga 2 HDR",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Magenta Hellas Sport 4 League",
+            "sat": "Hotbird 13F 13.0°e",
+            "freq": "11823 H 27500 - 3/4",
+            "encry": "MPEG-4 Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Magenta Hellas Sport 4 League",
+            "sat": "Eutelsat 9B 9.0°e",
+            "freq": "12475 H 27500 - 2/3",
+            "encry": "MPEG-4 NDS",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Horizons 2 84.8°e",
+            "freq": "11840 H 28800 - 2/3",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "ABS 2A 75.0°e",
+            "freq": "11920 V 45000 - 2/3",
+            "encry": "MPEG-4 Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Express AT2 56.0°e",
+            "freq": "12476 R 27500 - 5/6",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Express AMU1 36.1°e",
+            "freq": "12380 L 27500 - 3/4",
+            "encry": "HD Exset",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Futbol 3 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Yamal 401 90.0°e",
+            "freq": "4064 R 15282 - 3/4",
+            "encry": "MPEG-4 GoSTcrypt",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Yamal 401 90.0°e",
+            "freq": "3688 R 15284 - 3/4",
+            "encry": "MPEG-4 GoSTcrypt",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Yamal 401 90.0°e",
+            "freq": "3786 R 15284 - 3/4",
+            "encry": "MPEG-4 GoSTcrypt",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "ABS 2A 75.0°e",
+            "freq": "11860 V 45000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Express AT2 56.0°e",
+            "freq": "12149 L 27500 - 3/4",
+            "encry": "MPEG-4 Exset",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Express AT2 56.0°e",
+            "freq": "12169 R 27500 - 5/6",
+            "encry": "MPEG-4 DreCrypt",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Express AT2 56.0°e",
+            "freq": "12476 R 27500 - 5/6",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Express AM6 53.0°e",
+            "freq": "10937 V 15284 - 3/4",
+            "encry": "MPEG-4 GoSTcrypt",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Yamal 601 49.0°e",
+            "freq": "3704 L 15284 - 3/4",
+            "encry": "MPEG-4 GoSTcrypt",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Express AM7 40.0°e",
+            "freq": "3665 L 15284 - 3/4",
+            "encry": "MPEG-4 GoSTcrypt",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Express AMU1 36.1°e",
+            "freq": "12380 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Express AMU1 36.1°e",
+            "freq": "12265 L 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "12015 R 27500 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MATCH! Russia HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11766 L 27500 - 3/4",
+            "encry": "HD Exset",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MAX Sport 4 Bulgaria HD",
+            "sat": "AzerSpace 2 45.0°e",
+            "freq": "11475 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MAX Sport 4 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12117 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MAX Sport 4 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12213 V 30000 - 7/8",
+            "encry": "Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MAX Sport 4 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD Bulcrypt",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MAX Sport 4 Bulgaria HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "12713 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "MAX Sport 4 Bulgaria HD",
+            "sat": "BulgariaSat 1 1.9°e",
+            "freq": "12476 V 30000 - 2/3",
+            "encry": "HD Bulcrypt",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Premier Sports 1 Ireland HD",
+            "sat": "Astra 2F 28.2°e",
+            "freq": "12188 H 27500 - 2/3",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Premier Sports 1 UK HD",
+            "sat": "Astra 2G 28.2°e",
+            "freq": "11686 V 23000 - 2/3",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Premier Sports GB Player HD 📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.premiersports.com/fr/live-now-on-demand",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Prima Sport RO 1 HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12290 V 30000 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Prima Sport RO 1 HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12524 V 30000 - 7/8",
+            "encry": "Viaccess",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Prima Sport RO 1 HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11900 H 28000 - 5/6",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "S Sport 1 Türkiye HD",
+            "sat": "Turksat 4A 42.0°e",
+            "freq": "12188 V 27500 - 5/6",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "S Sport+ Streaming",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Setanta Sports 2 Eurasia HD",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "12657 V 45000 - 3/4",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Setanta Sports 2 Eurasia HD",
+            "sat": "MonacoSat 52.0°e",
+            "freq": "10845 H 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Setanta Sports 2 Eurasia HD",
+            "sat": "Eutelsat 36D 35.9°e",
+            "freq": "11650 V 10000 - 2/3",
+            "encry": "HD TrophyAccess",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "SportKlub 1 Slovenija HD",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11471 H 30000 - 3/4",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "SportKlub 2 Hrvatska",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11678 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Sporty TV Africa HD",
+            "sat": "Express AMU1 36.1°e",
+            "freq": "12265 V 27500 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Sporty TV Africa HD",
+            "sat": "Astra 2F 28.2°e",
+            "freq": "12605 V 30000 - 5/6",
+            "encry": "Free To Air",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Sporty TV Africa HD",
+            "sat": "Astra 2G 28.2°e",
+            "freq": "11135 V 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Sporty TV Africa HD",
+            "sat": "Eutelsat 3B 3.1°e",
+            "freq": "3918 R 19630 - 3/4",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "10806 V 30000 - 3/4",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "SuperSport 2 Albania HD",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "10845 H 30000 - 3/5",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "SuperSport LaLiga HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11554 V 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "SuperSport LaLiga HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11594 V 27500 - 5/6",
+            "encry": "Irdeto",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "TSN Malta 4 HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "TV2 Play Norge📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://play.tv2.no/sport",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "TV2 Sport Premium HD",
+            "sat": "Thor 6 5.0°e",
+            "freq": "11385 V 30000 - 3/4",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "TV2 Sport Premium HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "10747 H 25000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "ViaPlay Norge HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
+        },
+        {
+            "channel": "Ziggo Sport 1 HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12129 V 29900 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Racing Santander vs Athletic Bilbao "
         },
         {
             "compet": "Spanish La Liga (Primera) - Week 18",
@@ -5509,16 +5509,16 @@
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
             "link": "",
             "related_to": " Celta Vigo vs Deportivo A Coruña "
         },
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11785 R 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Celta Vigo vs Deportivo A Coruña "
         },
@@ -5534,7 +5534,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "AzerSpace 2 45.0°e",
             "freq": "11475 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Celta Vigo vs Deportivo A Coruña "
         },
@@ -5566,7 +5566,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12713 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Celta Vigo vs Deportivo A Coruña "
         },
@@ -5638,7 +5638,7 @@
             "channel": "S Sport 1 Türkiye HD",
             "sat": "Turksat 4A 42.0°e",
             "freq": "12188 V 27500 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Celta Vigo vs Deportivo A Coruña "
         },
@@ -5692,14 +5692,6 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Celta Vigo vs Deportivo A Coruña "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "11785 H 28000 - 7/8",
             "encry": "NagraVision",
@@ -5708,9 +5700,9 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Amos 3 4.0°w",
-            "freq": "11258 H 30000 - 3/4",
-            "encry": "HD Conax",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Celta Vigo vs Deportivo A Coruña "
         },
@@ -5719,6 +5711,14 @@
             "sat": "Amos 3 4.0°w",
             "freq": "10806 V 30000 - 3/4",
             "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Celta Vigo vs Deportivo A Coruña "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Celta Vigo vs Deportivo A Coruña "
         },
@@ -5798,7 +5798,7 @@
             "channel": "Ziggo Sport 2",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "encry": "MPEG-4 Nagra",
             "link": "",
             "related_to": " Celta Vigo vs Deportivo A Coruña "
         },
@@ -5816,7 +5816,7 @@
             "channel": "Arena M1 Premium MKD HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12246 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Real Betis vs Alavés "
         },
@@ -5824,7 +5824,7 @@
             "channel": "Arena Premium 1 Srbija HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12402 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Real Betis vs Alavés "
         },
@@ -6127,16 +6127,16 @@
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
             "link": "",
             "related_to": " Real Betis vs Alavés "
         },
         {
             "channel": "MATCH! Futbol 2 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11785 R 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Real Betis vs Alavés "
         },
@@ -6152,7 +6152,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "AzerSpace 2 45.0°e",
             "freq": "11475 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Real Betis vs Alavés "
         },
@@ -6184,7 +6184,7 @@
             "channel": "MAX Sport 4 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12713 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Real Betis vs Alavés "
         },
@@ -6240,7 +6240,7 @@
             "channel": "S Sport 1 Türkiye HD",
             "sat": "Turksat 4A 42.0°e",
             "freq": "12188 V 27500 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Real Betis vs Alavés "
         },
@@ -6270,14 +6270,6 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Real Betis vs Alavés "
-        },
-        {
-            "channel": "Spíler 2 TV Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "11785 H 28000 - 7/8",
             "encry": "NagraVision",
@@ -6286,9 +6278,9 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Amos 3 4.0°w",
-            "freq": "11258 H 30000 - 3/4",
-            "encry": "HD Conax",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Real Betis vs Alavés "
         },
@@ -6297,6 +6289,14 @@
             "sat": "Amos 3 4.0°w",
             "freq": "10806 V 30000 - 3/4",
             "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Real Betis vs Alavés "
+        },
+        {
+            "channel": "Spíler 2 TV Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Real Betis vs Alavés "
         },
@@ -6376,7 +6376,7 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Real Betis vs Alavés "
         },
@@ -6384,7 +6384,7 @@
             "channel": "Ziggo Sport 2",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "encry": "MPEG-4 Nagra",
             "link": "",
             "related_to": " Real Betis vs Alavés "
         },
@@ -6529,16 +6529,16 @@
         {
             "channel": "M+ LaLiga HD",
             "sat": "Astra 1M 19.2°e",
-            "freq": "10876 V 22000 - 5/6",
-            "encry": "NagraVision",
+            "freq": "10818 V 22000 - 2/3",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Elche vs Getafe "
         },
         {
             "channel": "M+ LaLiga HD",
             "sat": "Astra 1M 19.2°e",
-            "freq": "10818 V 22000 - 2/3",
-            "encry": "HD NagraVision",
+            "freq": "10876 V 22000 - 5/6",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Elche vs Getafe "
         },
@@ -6560,17 +6560,17 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "Conax",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Elche vs Getafe "
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11785 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Elche vs Getafe "
         },
@@ -6623,6 +6623,14 @@
             "related_to": " Elche vs Getafe "
         },
         {
+            "channel": "Ziggo Sport 1 HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12129 V 29900 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Elche vs Getafe "
+        },
+        {
             "compet": "Spanish La Liga (Primera) - Week 19",
             "match": " Atlético Madrid vs Racing Santander ",
             "flags": {
@@ -6637,6 +6645,14 @@
             "sat": "Hotbird 13G 13.0°e",
             "freq": "11449 H 27500 - 5/6",
             "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Atlético Madrid vs Racing Santander "
+        },
+        {
+            "channel": "DAZN 1 Belgium",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
             "link": "",
             "related_to": " Atlético Madrid vs Racing Santander "
         },
@@ -6747,16 +6763,16 @@
         {
             "channel": "LaLiga TV Bar HD",
             "sat": "Astra 1M 19.2°e",
-            "freq": "10818 V 22000 - 2/3",
-            "encry": "HD NagraVision",
+            "freq": "10876 V 22000 - 5/6",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Atlético Madrid vs Racing Santander "
         },
         {
             "channel": "LaLiga TV Bar HD",
             "sat": "Astra 1M 19.2°e",
-            "freq": "10876 V 22000 - 5/6",
-            "encry": "NagraVision",
+            "freq": "10818 V 22000 - 2/3",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Atlético Madrid vs Racing Santander "
         },
@@ -6794,17 +6810,17 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "Conax",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Atlético Madrid vs Racing Santander "
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11785 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Atlético Madrid vs Racing Santander "
         },
@@ -6987,14 +7003,6 @@
             "related_to": " Deportivo A Coruña vs Rayo Vallecano "
         },
         {
-            "channel": "Disney+ UK",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Deportivo A Coruña vs Rayo Vallecano "
-        },
-        {
             "channel": "ESPN+ USA",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -7036,17 +7044,17 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "Conax",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Deportivo A Coruña vs Rayo Vallecano "
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11785 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Deportivo A Coruña vs Rayo Vallecano "
         },
@@ -7113,6 +7121,14 @@
             "sat": "Hotbird 13G 13.0°e",
             "freq": "11449 H 27500 - 5/6",
             "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Real Madrid vs Levante "
+        },
+        {
+            "channel": "DAZN 2 Belgium",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
             "link": "",
             "related_to": " Real Madrid vs Levante "
         },
@@ -7270,17 +7286,17 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "Conax",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Real Madrid vs Levante "
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11785 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Real Madrid vs Levante "
         },
@@ -7504,17 +7520,17 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "Conax",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Alavés vs Real Sociedad "
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11785 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Alavés vs Real Sociedad "
         },
@@ -7565,6 +7581,192 @@
             "encry": "LiveOnSat.com",
             "link": "",
             "related_to": " Alavés vs Real Sociedad "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 19",
+            "match": " Valencia vs Málaga ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "15:15",
+            "date": "2027-01-10"
+        },
+        {
+            "channel": "Canal+ Sport 6 Polska HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "11449 H 27500 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "DAZN Belgium📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.dazn.com/en-BE/",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "DAZN Deutsch",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "DAZN España",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "DAZN France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "DAZN Italia",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "DAZN Japan",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "DAZN LaLiga 2 HD",
+            "sat": "Astra 1M 19.2°e",
+            "freq": "10788 V 22000 - 5/6",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "DAZN LaLiga 2 HD",
+            "sat": "Astra 1M 19.2°e",
+            "freq": "10758 V 22000 - 2/3",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "DAZN Portugal",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "Disney+ UK",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "ESPN+ USA",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "Fast Sports📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://fasttv.am/live-sports?sport_type=football",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "S Sport+ Streaming",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "SuperSport LaLiga HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11554 V 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "SuperSport LaLiga HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11594 V 27500 - 5/6",
+            "encry": "Irdeto",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "TV2 Play Norge📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://play.tv2.no/sport",
+            "related_to": " Valencia vs Málaga "
+        },
+        {
+            "channel": "ViaPlay Norge HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Valencia vs Málaga "
         },
         {
             "compet": "Spanish La Liga (Primera) - Week 19",
@@ -7722,17 +7924,17 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "Conax",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Espanyol vs Real Betis "
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11785 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Espanyol vs Real Betis "
         },
@@ -7783,192 +7985,6 @@
             "encry": "LiveOnSat.com",
             "link": "",
             "related_to": " Espanyol vs Real Betis "
-        },
-        {
-            "compet": "Spanish La Liga (Primera) - Week 19",
-            "match": " Valencia vs Málaga ",
-            "flags": {
-                "team1": "spain",
-                "team2": "spain"
-            },
-            "time": "15:15",
-            "date": "2027-01-10"
-        },
-        {
-            "channel": "Canal+ Sport 6 Polska HD",
-            "sat": "Hotbird 13G 13.0°e",
-            "freq": "11449 H 27500 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "DAZN Belgium📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.dazn.com/en-BE/",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "DAZN Deutsch",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "DAZN España",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "DAZN France",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "DAZN Italia",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "DAZN Japan",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "DAZN LaLiga 2 HD",
-            "sat": "Astra 1M 19.2°e",
-            "freq": "10758 V 22000 - 2/3",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "DAZN LaLiga 2 HD",
-            "sat": "Astra 1M 19.2°e",
-            "freq": "10788 V 22000 - 5/6",
-            "encry": "Seca",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "DAZN Portugal",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "Disney+ Danmark",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "Disney+ France",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 -",
-            "encry": "",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "Disney+ Suomi",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 -",
-            "encry": "",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "Disney+ Sverige",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "Disney+ UK",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "ESPN+ USA",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "Fast Sports📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://fasttv.am/live-sports?sport_type=football",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "S Sport+ Streaming",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "SuperSport LaLiga HD",
-            "sat": "Intelsat 20 68.5°e",
-            "freq": "11554 V 30000 - 2/3",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "SuperSport LaLiga HD",
-            "sat": "Intelsat 20 68.5°e",
-            "freq": "11594 V 27500 - 5/6",
-            "encry": "Irdeto",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "TV2 Play Norge📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://play.tv2.no/sport",
-            "related_to": " Valencia vs Málaga "
-        },
-        {
-            "channel": "ViaPlay Norge HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Valencia vs Málaga "
         },
         {
             "compet": "Spanish La Liga (Primera) - Week 19",
@@ -8048,7 +8064,7 @@
             "channel": "DAZN LaLiga HD",
             "sat": "Astra 1L 19.2°e",
             "freq": "11038 V 22000 - 5/6",
-            "encry": "NagraVision",
+            "encry": "Seca",
             "link": "",
             "related_to": " Athletic Bilbao vs Villarreal "
         },
@@ -8119,16 +8135,16 @@
         {
             "channel": "LaLiga TV Bar HD",
             "sat": "Astra 1M 19.2°e",
-            "freq": "10818 V 22000 - 2/3",
-            "encry": "HD NagraVision",
+            "freq": "10876 V 22000 - 5/6",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Athletic Bilbao vs Villarreal "
         },
         {
             "channel": "LaLiga TV Bar HD",
             "sat": "Astra 1M 19.2°e",
-            "freq": "10876 V 22000 - 5/6",
-            "encry": "NagraVision",
+            "freq": "10818 V 22000 - 2/3",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Athletic Bilbao vs Villarreal "
         },
@@ -8142,17 +8158,17 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "Conax",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Athletic Bilbao vs Villarreal "
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11785 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Athletic Bilbao vs Villarreal "
         },
@@ -8400,17 +8416,17 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "Conax",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Osasuna vs Barcelona "
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11785 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Osasuna vs Barcelona "
         },
@@ -8634,17 +8650,17 @@
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11727 V 28000 - 7/8",
-            "encry": "Conax",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11785 H 28000 - 7/8",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Sevilla vs Celta Vigo "
         },
         {
             "channel": "Spíler 2 TV Hungary HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11785 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11727 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Sevilla vs Celta Vigo "
         },
@@ -8695,6 +8711,498 @@
             "encry": "LiveOnSat.com",
             "link": "",
             "related_to": " Sevilla vs Celta Vigo "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 20",
+            "match": " Levante vs Espanyol ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "20:00",
+            "date": "2027-01-15"
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Levante vs Espanyol "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Levante vs Espanyol "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Levante vs Espanyol "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Levante vs Espanyol "
+        },
+        {
+            "channel": "Disney+ UK",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Levante vs Espanyol "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 20",
+            "match": " Villarreal vs Alavés ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "13:00",
+            "date": "2027-01-16"
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Villarreal vs Alavés "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Villarreal vs Alavés "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Villarreal vs Alavés "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Villarreal vs Alavés "
+        },
+        {
+            "channel": "Disney+ UK",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Villarreal vs Alavés "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 20",
+            "match": " Atlético Madrid vs Real Sociedad ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "15:15",
+            "date": "2027-01-16"
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Atlético Madrid vs Real Sociedad "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Atlético Madrid vs Real Sociedad "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Atlético Madrid vs Real Sociedad "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Atlético Madrid vs Real Sociedad "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 20",
+            "match": " Real Betis vs Deportivo A Coruña ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "17:30",
+            "date": "2027-01-16"
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Real Betis vs Deportivo A Coruña "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Real Betis vs Deportivo A Coruña "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Real Betis vs Deportivo A Coruña "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Real Betis vs Deportivo A Coruña "
+        },
+        {
+            "channel": "Disney+ UK",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Real Betis vs Deportivo A Coruña "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 20",
+            "match": " Málaga vs Real Madrid ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "20:00",
+            "date": "2027-01-16"
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Málaga vs Real Madrid "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Málaga vs Real Madrid "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Málaga vs Real Madrid "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Málaga vs Real Madrid "
+        },
+        {
+            "channel": "Disney+ UK",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Málaga vs Real Madrid "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 20",
+            "match": " Getafe vs Athletic Bilbao ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "13:00",
+            "date": "2027-01-17"
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Getafe vs Athletic Bilbao "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Getafe vs Athletic Bilbao "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Getafe vs Athletic Bilbao "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Getafe vs Athletic Bilbao "
+        },
+        {
+            "channel": "Disney+ UK",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Getafe vs Athletic Bilbao "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 20",
+            "match": " Barcelona vs Elche ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "15:15",
+            "date": "2027-01-17"
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Barcelona vs Elche "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Barcelona vs Elche "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Barcelona vs Elche "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Barcelona vs Elche "
+        },
+        {
+            "channel": "Disney+ UK",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Barcelona vs Elche "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 20",
+            "match": " Rayo Vallecano vs Sevilla ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "17:30",
+            "date": "2027-01-17"
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Rayo Vallecano vs Sevilla "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Rayo Vallecano vs Sevilla "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Rayo Vallecano vs Sevilla "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Rayo Vallecano vs Sevilla "
+        },
+        {
+            "channel": "Disney+ UK",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Rayo Vallecano vs Sevilla "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 20",
+            "match": " Celta Vigo vs Valencia ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "20:00",
+            "date": "2027-01-17"
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Celta Vigo vs Valencia "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Celta Vigo vs Valencia "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Celta Vigo vs Valencia "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Celta Vigo vs Valencia "
+        },
+        {
+            "channel": "Disney+ UK",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Celta Vigo vs Valencia "
+        },
+        {
+            "compet": "Spanish La Liga (Primera) - Week 20",
+            "match": " Racing Santander vs Osasuna ",
+            "flags": {
+                "team1": "spain",
+                "team2": "spain"
+            },
+            "time": "20:00",
+            "date": "2027-01-18"
+        },
+        {
+            "channel": "Disney+ Danmark",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Osasuna "
+        },
+        {
+            "channel": "Disney+ France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Osasuna "
+        },
+        {
+            "channel": "Disney+ Suomi",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 -",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Osasuna "
+        },
+        {
+            "channel": "Disney+ Sverige",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Osasuna "
+        },
+        {
+            "channel": "Disney+ UK",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Racing Santander vs Osasuna "
         }
     ]
 }

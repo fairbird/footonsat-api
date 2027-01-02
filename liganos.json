@@ -102,7 +102,7 @@
             "channel": "Kanal 1 Sport Slovakia HD",
             "sat": "Astra 3B 23.5°e",
             "freq": "12012 V 29900 - 2/3",
-            "encry": "HD Irdeto",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sporting Lisbon vs Santa Clara "
         },
@@ -110,7 +110,7 @@
             "channel": "Kanal 1 Sport Slovakia HD",
             "sat": "Eutelsat 16A 16.0°e",
             "freq": "11366 V 30000 - 2/3",
-            "encry": "HD Irdeto",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sporting Lisbon vs Santa Clara "
         },
@@ -118,7 +118,7 @@
             "channel": "Kanal 1 Sport Slovakia HD",
             "sat": "Thor 6 0.8°w",
             "freq": "12034 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sporting Lisbon vs Santa Clara "
         },
@@ -238,7 +238,7 @@
             "channel": "Sportdigital FUSSBALL HD",
             "sat": "Astra 1L 19.2°e",
             "freq": "11186 V 22000 - 2/3",
-            "encry": "HD VideoGuard",
+            "encry": "HD CryptoWorks",
             "link": "",
             "related_to": " Sporting Lisbon vs Santa Clara "
         },
@@ -286,7 +286,7 @@
             "channel": "TV4 Sportkanalen HD",
             "sat": "Thor 6 0.8°w",
             "freq": "10778 H 25000 - 3/4",
-            "encry": "HD VideoGuard",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sporting Lisbon vs Santa Clara "
         },
@@ -378,6 +378,42 @@
         },
         {
             "compet": "Portuguese Liga 1 - Week 17",
+            "match": " Alverca vs Marítimo ",
+            "flags": {
+                "team1": "portugal",
+                "team2": "portugal"
+            },
+            "time": "15:30",
+            "date": "2027-01-10"
+        },
+        {
+            "channel": "Sport TV1 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12246 H 27500 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Alverca vs Marítimo "
+        },
+        {
+            "compet": "Portuguese Liga 1 - Week 17",
+            "match": " Nacional Madeira vs Gil Vicente ",
+            "flags": {
+                "team1": "portugal",
+                "team2": "portugal"
+            },
+            "time": "15:30",
+            "date": "2027-01-10"
+        },
+        {
+            "channel": "Sport TV2 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12246 H 27500 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Nacional Madeira vs Gil Vicente "
+        },
+        {
+            "compet": "Portuguese Liga 1 - Week 17",
             "match": " Arouca vs Benfica ",
             "flags": {
                 "team1": "portugal",
@@ -406,7 +442,7 @@
             "channel": "Kanal 1 Sport Slovakia HD",
             "sat": "Astra 3B 23.5°e",
             "freq": "12012 V 29900 - 2/3",
-            "encry": "HD Irdeto",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Arouca vs Benfica "
         },
@@ -414,7 +450,7 @@
             "channel": "Kanal 1 Sport Slovakia HD",
             "sat": "Eutelsat 16A 16.0°e",
             "freq": "11366 V 30000 - 2/3",
-            "encry": "HD Irdeto",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Arouca vs Benfica "
         },
@@ -422,7 +458,7 @@
             "channel": "Kanal 1 Sport Slovakia HD",
             "sat": "Thor 6 0.8°w",
             "freq": "12034 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Arouca vs Benfica "
         },
@@ -438,9 +474,27 @@
             "channel": "Sportdigital FUSSBALL HD",
             "sat": "Astra 1L 19.2°e",
             "freq": "11186 V 22000 - 2/3",
-            "encry": "HD VideoGuard",
+            "encry": "HD CryptoWorks",
             "link": "",
             "related_to": " Arouca vs Benfica "
+        },
+        {
+            "compet": "Portuguese Liga 1 - Week 17",
+            "match": " Academico Viseu vs Casa Pia ",
+            "flags": {
+                "team1": "portugal",
+                "team2": "portugal"
+            },
+            "time": "18:00",
+            "date": "2027-01-10"
+        },
+        {
+            "channel": "Sport TV2 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12246 H 27500 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Academico Viseu vs Casa Pia "
         },
         {
             "compet": "Portuguese Liga 1 - Week 17",
@@ -480,7 +534,7 @@
             "channel": "Kanal 1 Sport Slovakia HD",
             "sat": "Astra 3B 23.5°e",
             "freq": "12012 V 29900 - 2/3",
-            "encry": "HD Irdeto",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sporting Braga vs FC Porto "
         },
@@ -488,7 +542,7 @@
             "channel": "Kanal 1 Sport Slovakia HD",
             "sat": "Eutelsat 16A 16.0°e",
             "freq": "11366 V 30000 - 2/3",
-            "encry": "HD Irdeto",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sporting Braga vs FC Porto "
         },
@@ -496,7 +550,7 @@
             "channel": "Kanal 1 Sport Slovakia HD",
             "sat": "Thor 6 0.8°w",
             "freq": "12034 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sporting Braga vs FC Porto "
         },
@@ -510,14 +564,6 @@
         },
         {
             "channel": "Sport 2 Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11766 V 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Sporting Braga vs FC Porto "
-        },
-        {
-            "channel": "Sport 2 Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "11785 H 28000 - 7/8",
             "encry": "NagraVision",
@@ -526,9 +572,9 @@
         },
         {
             "channel": "Sport 2 Hungary HD",
-            "sat": "Amos 3 4.0°w",
-            "freq": "11258 H 30000 - 3/4",
-            "encry": "HD Conax",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11766 V 28000 - 7/8",
+            "encry": "Conax",
             "link": "",
             "related_to": " Sporting Braga vs FC Porto "
         },
@@ -537,6 +583,14 @@
             "sat": "Amos 3 4.0°w",
             "freq": "10806 V 30000 - 3/4",
             "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Sporting Braga vs FC Porto "
+        },
+        {
+            "channel": "Sport 2 Hungary HD",
+            "sat": "Amos 3 4.0°w",
+            "freq": "11258 H 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sporting Braga vs FC Porto "
         },
@@ -598,7 +652,7 @@
             "channel": "Sportdigital FUSSBALL HD",
             "sat": "Astra 1L 19.2°e",
             "freq": "11186 V 22000 - 2/3",
-            "encry": "HD VideoGuard",
+            "encry": "HD CryptoWorks",
             "link": "",
             "related_to": " Academico Viseu vs Benfica "
         },

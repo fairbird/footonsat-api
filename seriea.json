@@ -14,7 +14,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "12265 V 28000 - 7/8",
-            "encry": "Irdeto",
+            "encry": "Conax",
             "link": "",
             "related_to": " Cagliari vs Genoa "
         },
@@ -277,16 +277,16 @@
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11823 R 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Cagliari vs Genoa "
         },
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Cagliari vs Genoa "
         },
@@ -309,14 +309,6 @@
         {
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12565 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Cagliari vs Genoa "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
             "freq": "12309 H 30000 - 5/6",
             "encry": "HD Conax",
             "link": "",
@@ -326,7 +318,15 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
             "freq": "12524 H 30000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Bulcrypt",
+            "link": "",
+            "related_to": " Cagliari vs Genoa "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD Bulcrypt",
             "link": "",
             "related_to": " Cagliari vs Genoa "
         },
@@ -334,7 +334,7 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12673 V 30000 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Cagliari vs Genoa "
         },
@@ -351,7 +351,7 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
             "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
+            "link": "https://kauppa.telia.fi/kauppa/mtv-katsomo",
             "related_to": " Cagliari vs Genoa "
         },
         {
@@ -405,16 +405,16 @@
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "12719 V 45000 - 3/4",
-            "encry": "MPEG-4 Irdeto",
+            "freq": "10720 H 30000 - 3/4",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Cagliari vs Genoa "
         },
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "10720 H 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12719 V 45000 - 3/4",
+            "encry": "MPEG-4 Irdeto",
             "link": "",
             "related_to": " Cagliari vs Genoa "
         },
@@ -446,7 +446,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Cagliari vs Genoa "
         },
@@ -462,7 +462,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Cagliari vs Genoa "
         },
@@ -478,7 +478,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Cagliari vs Genoa "
         },
@@ -501,15 +501,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Cagliari vs Genoa "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Cagliari vs Genoa "
@@ -598,9 +598,667 @@
             "channel": "Ziggo Sport 2",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "encry": "MPEG-4 Nagra",
             "link": "",
             "related_to": " Cagliari vs Genoa "
+        },
+        {
+            "compet": "Italian Serie A - Week 17",
+            "match": " Fiorentina vs Lazio ",
+            "flags": {
+                "team1": "italy",
+                "team2": "italy"
+            },
+            "time": "14:00",
+            "date": "2027-01-02"
+        },
+        {
+            "channel": "Arena 4 Hungary HD",
+            "sat": "Thor 5 0.8°w",
+            "freq": "12265 V 28000 - 7/8",
+            "encry": "Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Arena 4 Hungary HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11804 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Arena M2 Premium MKD HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12246 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Arena Premium 2 BiH HD",
+            "sat": "Astra 3B 23.5°e",
+            "freq": "0000 0",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Arena Premium 2 Srbija HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12480 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Arena Premium 2 Srbija HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12402 V 30000 - 3/4",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Arena Premium 2 Srbija HD",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11429 V 28330 - 3/5",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Arena Sport 2 Slovenija HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Arena Sport 3 Hrvatska HD",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11512 H 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Astro Football HD",
+            "sat": "Measat 3b 91.5°e",
+            "freq": "10932 V 30000 - 5/6",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "beIN Sports Australia 3 HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Cytavision Sports 4 HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "DAZN 1 Italia HD",
+            "sat": "Hotbird 13F 13.0°e",
+            "freq": "11843 V 29900 - 5/6",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "DAZN Belgium📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.dazn.com/en-BE/",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "DAZN Deutsch",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "DAZN España",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "DAZN France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "DAZN Great Britain📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.dazn.com/en-GB/signin",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "DAZN Ireland📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://www.dazn.com/en-IE/home",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "DAZN Italia",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Digi Sport 1 Romania HD",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11862 H 28000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Digi Sport 1 Romania HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11823 H 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Eleven Sports 2 Polska HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "11488 V 27500 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Eleven Sports 2 Polska HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "11488 H 27500 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Fast Sports 2 Armenia📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://fasttv.am/tv-channels/fastsports2",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Fast Sports📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://fasttv.am/live-sports?sport_type=football",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "LaLiga TV Bar 4",
+            "sat": "Astra 1KR 19.2°e",
+            "freq": "11686 V 22000 - 5/6",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Magenta Hellas Sport 1 HD",
+            "sat": "Hotbird 13F 13.0°e",
+            "freq": "12130 H 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Magenta Hellas Sport 1 HD",
+            "sat": "Eutelsat 9B 9.0°e",
+            "freq": "12284 H 27500 - 2/3",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MATCH! Futbol 1 HD",
+            "sat": "Horizons 2 84.8°e",
+            "freq": "11840 H 28800 - 2/3",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MATCH! Futbol 1 HD",
+            "sat": "ABS 2A 75.0°e",
+            "freq": "11860 V 45000 - 2/3",
+            "encry": "MPEG-4 Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MATCH! Futbol 1 HD",
+            "sat": "Express AT2 56.0°e",
+            "freq": "12476 R 27500 - 5/6",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MATCH! Futbol 1 HD",
+            "sat": "Express AMU1 36.1°e",
+            "freq": "12380 L 27500 - 3/4",
+            "encry": "HD Exset",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MATCH! Futbol 1 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11785 R 27500 - 3/4",
+            "encry": "MPEG-4 Viaccess",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MATCH! Futbol 1 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MATCH! Futbol 1 HD",
+            "sat": "Eutelsat 36C 35.9°e",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MATCH! Futbol 1 HD",
+            "sat": "Intelsat 10-02 1.0°w",
+            "freq": "12643 H 30000 - 7/8",
+            "encry": "HD Verimatrix",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "AzerSpace 2 45.0°e",
+            "freq": "12600 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12309 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12524 H 30000 - 7/8",
+            "encry": "Bulcrypt",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD Bulcrypt",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "12673 V 30000 - 5/6",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "BulgariaSat 1 1.9°e",
+            "freq": "12092 V 30000 - 2/3",
+            "encry": "HD Bulcrypt",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MTV Katsomon+📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://kauppa.telia.fi/kauppa/mtv-katsomo",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "MTV Urheilu 1 Suomi HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12476 H 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Paramount+ USA",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Peacock Premium USA",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Prima Sport RO 1 HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12290 V 30000 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Prima Sport RO 1 HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12524 V 30000 - 7/8",
+            "encry": "Viaccess",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Prima Sport RO 1 HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11900 H 28000 - 5/6",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "QazSport HD",
+            "sat": "KazSat 2 86.5°e",
+            "freq": "11495 V 09000 - 8/9",
+            "encry": "MPEG-4 Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "QazSport HD",
+            "sat": "KazSat 2 86.5°e",
+            "freq": "11660 V 14663 - 8/9",
+            "encry": "MPEG-4 Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "QazSport HD",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "10804 H 30000 - 3/4",
+            "encry": "MPEG-4 Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "QazSport HD",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "12657 V 45000 - 3/4",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "QazSport HD",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "10846 H 30000 - 3/4",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "QazSport HD",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "10846 V 30000 - 3/4",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "S Sport 2 Türkiye HD",
+            "sat": "Turksat 4A 42.0°e",
+            "freq": "11880 H 20000 - 3/4",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "S Sport+ Streaming",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12070 H 27500 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12012 V 29900 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11055 V 27500 - 4/3",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12149 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport 1 Slovakia HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12012 V 29900 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport 1 Slovakia HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12070 H 27500 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport 1 Slovakia HD",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11055 V 27500 - 4/3",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport 1 Slovakia HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport 1 Slovakia HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12149 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport TV 2 Azerbaijan",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Sport TV1 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12246 H 27500 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "SuperSport Kickoff HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11514 H 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "SuperSport Kickoff HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11594 V 27500 - 5/6",
+            "encry": "Irdeto",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Tring Sport 1 HD",
+            "sat": "Hellas Sat 4 39.0°e",
+            "freq": "10890 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "TSN Malta 3 HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "TV2 Play Danmark📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://play.tv2.dk/sport",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "TV2 Sport Dansk HD",
+            "sat": "Thor 6 5.0°e",
+            "freq": "11305 H 30000 - 3/4",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "TV2 Sport Dansk HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "10716 H 25000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "TV4 Fotboll HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "10872 V 25000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "TV4 Play Sverige📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "https://www.tv4play.se/sport",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "VG+ Sport Norge📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://www.vgtv.no/live",
+            "related_to": " Fiorentina vs Lazio "
+        },
+        {
+            "channel": "Ziggo Sport 2",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12129 V 29900 - 3/4",
+            "encry": "MPEG-4 Nagra",
+            "link": "",
+            "related_to": " Fiorentina vs Lazio "
         },
         {
             "compet": "Italian Serie A - Week 17",
@@ -833,14 +1491,14 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
             "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
+            "link": "https://kauppa.telia.fi/kauppa/mtv-katsomo",
             "related_to": " Torino vs Venezia "
         },
         {
             "channel": "MTV MAX Suomi HD",
             "sat": "Thor 6 0.8°w",
             "freq": "10841 H 25000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Torino vs Venezia "
         },
@@ -864,7 +1522,7 @@
             "channel": "Prima Sport RO 3 HD",
             "sat": "Hellas Sat 3 39.0°e",
             "freq": "12606 V 30000 - 3/4",
-            "encry": "HD VideoGuard",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Torino vs Venezia "
         },
@@ -879,16 +1537,16 @@
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "12719 V 45000 - 3/4",
-            "encry": "MPEG-4 Irdeto",
+            "freq": "10720 H 30000 - 3/4",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Torino vs Venezia "
         },
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "10720 H 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12719 V 45000 - 3/4",
+            "encry": "MPEG-4 Irdeto",
             "link": "",
             "related_to": " Torino vs Venezia "
         },
@@ -1000,7 +1658,7 @@
             "channel": "TV4 Sportkanalen HD",
             "sat": "Thor 6 0.8°w",
             "freq": "10778 H 25000 - 3/4",
-            "encry": "HD VideoGuard",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Torino vs Venezia "
         },
@@ -1011,656 +1669,6 @@
             "encry": "",
             "link": "https://www.vgtv.no/live",
             "related_to": " Torino vs Venezia "
-        },
-        {
-            "compet": "Italian Serie A - Week 17",
-            "match": " Fiorentina vs Lazio ",
-            "flags": {
-                "team1": "italy",
-                "team2": "italy"
-            },
-            "time": "14:00",
-            "date": "2027-01-02"
-        },
-        {
-            "channel": "Arena 4 Hungary HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "12265 V 28000 - 7/8",
-            "encry": "Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Arena 4 Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11804 V 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Arena M2 Premium MKD HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12246 V 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Arena Premium 2 BiH HD",
-            "sat": "Astra 3B 23.5°e",
-            "freq": "0000 0",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Arena Premium 2 Srbija HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12480 V 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Arena Premium 2 Srbija HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12402 V 30000 - 3/4",
-            "encry": "MPEG-4 Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Arena Premium 2 Srbija HD",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "11429 V 28330 - 3/5",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Arena Sport 2 Slovenija HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Arena Sport 3 Hrvatska HD",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "11512 H 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Astro Football HD",
-            "sat": "Measat 3b 91.5°e",
-            "freq": "10932 V 30000 - 5/6",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "beIN Sports Australia 3 HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Cytavision Sports 4 HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "DAZN 1 Italia HD",
-            "sat": "Hotbird 13F 13.0°e",
-            "freq": "11843 V 29900 - 5/6",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "DAZN Belgium📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.dazn.com/en-BE/",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "DAZN Deutsch",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "DAZN España",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "DAZN France",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "DAZN Great Britain📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.dazn.com/en-GB/signin",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "DAZN Ireland📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://www.dazn.com/en-IE/home",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "DAZN Italia",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Digi Sport 1 Romania HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11862 H 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Digi Sport 1 Romania HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Eleven Sports 2 Polska HD",
-            "sat": "Hotbird 13G 13.0°e",
-            "freq": "11488 V 27500 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Eleven Sports 2 Polska HD",
-            "sat": "Hotbird 13G 13.0°e",
-            "freq": "11488 H 27500 - 3/4",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Fast Sports 2 Armenia📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://fasttv.am/tv-channels/fastsports2",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Fast Sports📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://fasttv.am/live-sports?sport_type=football",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "LaLiga TV Bar 4",
-            "sat": "Astra 1KR 19.2°e",
-            "freq": "11686 V 22000 - 5/6",
-            "encry": "Seca",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Magenta Hellas Sport 1 HD",
-            "sat": "Hotbird 13F 13.0°e",
-            "freq": "12130 H 30000 - 5/6",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Magenta Hellas Sport 1 HD",
-            "sat": "Eutelsat 9B 9.0°e",
-            "freq": "12284 H 27500 - 2/3",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MATCH! Futbol 1 HD",
-            "sat": "Horizons 2 84.8°e",
-            "freq": "11840 H 28800 - 2/3",
-            "encry": "MPEG-4 Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MATCH! Futbol 1 HD",
-            "sat": "ABS 2A 75.0°e",
-            "freq": "11860 V 45000 - 2/3",
-            "encry": "MPEG-4 Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MATCH! Futbol 1 HD",
-            "sat": "Express AT2 56.0°e",
-            "freq": "12476 R 27500 - 5/6",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MATCH! Futbol 1 HD",
-            "sat": "Express AMU1 36.1°e",
-            "freq": "12380 L 27500 - 3/4",
-            "encry": "HD Exset",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MATCH! Futbol 1 HD",
-            "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11785 R 27500 - 3/4",
-            "encry": "MPEG-4 Viaccess",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MATCH! Futbol 1 HD",
-            "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11823 R 27500 - 3/4",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MATCH! Futbol 1 HD",
-            "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MATCH! Futbol 1 HD",
-            "sat": "Intelsat 10-02 1.0°w",
-            "freq": "12643 H 30000 - 7/8",
-            "encry": "HD Verimatrix",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "AzerSpace 2 45.0°e",
-            "freq": "12600 V 30000 - 5/6",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12565 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12309 H 30000 - 5/6",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12524 H 30000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "Hotbird 13G 13.0°e",
-            "freq": "12673 V 30000 - 5/6",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "BulgariaSat 1 1.9°e",
-            "freq": "12092 V 30000 - 2/3",
-            "encry": "HD Bulcrypt",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MTV Katsomon+📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "MTV Urheilu 1 Suomi HD",
-            "sat": "Thor 7 0.6°w",
-            "freq": "12476 H 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Paramount+ USA",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Peacock Premium USA",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Prima Sport RO 1 HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12290 V 30000 - 3/4",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Prima Sport RO 1 HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12524 V 30000 - 7/8",
-            "encry": "Viaccess",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Prima Sport RO 1 HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11900 H 28000 - 5/6",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "QazSport HD",
-            "sat": "KazSat 2 86.5°e",
-            "freq": "11495 V 09000 - 8/9",
-            "encry": "MPEG-4 Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "QazSport HD",
-            "sat": "KazSat 2 86.5°e",
-            "freq": "11660 V 14663 - 8/9",
-            "encry": "MPEG-4 Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "QazSport HD",
-            "sat": "KazSat 3 58.5°e",
-            "freq": "10846 H 30000 - 3/4",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "QazSport HD",
-            "sat": "KazSat 3 58.5°e",
-            "freq": "10804 H 30000 - 3/4",
-            "encry": "MPEG-4 NDS",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "QazSport HD",
-            "sat": "KazSat 3 58.5°e",
-            "freq": "12657 V 45000 - 3/4",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "QazSport HD",
-            "sat": "KazSat 3 58.5°e",
-            "freq": "10846 V 30000 - 3/4",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "S Sport 2 Türkiye HD",
-            "sat": "Turksat 4A 42.0°e",
-            "freq": "11880 H 20000 - 3/4",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "S Sport+ Streaming",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "11055 V 27500 - 4/3",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
-            "encry": "HD CryptoWorks",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Sport 1 Slovakia HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Sport 1 Slovakia HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Sport 1 Slovakia HD",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "11055 V 27500 - 4/3",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Sport 1 Slovakia HD",
-            "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Sport 1 Slovakia HD",
-            "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Sport TV1 Portugal HD",
-            "sat": "Hispasat 30W-5 30.0°w",
-            "freq": "12246 H 27500 - 3/4",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "SuperSport Kickoff HD",
-            "sat": "Intelsat 20 68.5°e",
-            "freq": "11594 V 27500 - 5/6",
-            "encry": "Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "SuperSport Kickoff HD",
-            "sat": "Intelsat 20 68.5°e",
-            "freq": "11514 H 30000 - 2/3",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Tring Sport 1 HD",
-            "sat": "Hellas Sat 4 39.0°e",
-            "freq": "10890 H 30000 - 5/6",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "TSN Malta 3 HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "TV2 Play Danmark📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://play.tv2.dk/sport",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "TV2 Sport Dansk HD",
-            "sat": "Thor 6 5.0°e",
-            "freq": "11305 H 30000 - 3/4",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "TV2 Sport Dansk HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "10716 H 25000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "TV4 Fotboll HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "10872 V 25000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "TV4 Play Sverige📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "https://www.tv4play.se/sport",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "VG+ Sport Norge📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://www.vgtv.no/live",
-            "related_to": " Fiorentina vs Lazio "
-        },
-        {
-            "channel": "Ziggo Sport 2",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12129 V 29900 - 3/4",
-            "encry": "MPEG-4 Viaccess",
-            "link": "",
-            "related_to": " Fiorentina vs Lazio "
         },
         {
             "compet": "Italian Serie A - Week 17",
@@ -1852,7 +1860,7 @@
             "channel": "Eleven Sports 1 Polska HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "11488 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -1884,7 +1892,7 @@
             "channel": "LaLiga TV Bar 4",
             "sat": "Astra 1KR 19.2°e",
             "freq": "11686 V 22000 - 5/6",
-            "encry": "Seca",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -1908,7 +1916,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -1916,7 +1924,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -1963,16 +1971,16 @@
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11823 R 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -1995,14 +2003,6 @@
         {
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12565 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Roma vs Frosinone "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
             "freq": "12309 H 30000 - 5/6",
             "encry": "HD Conax",
             "link": "",
@@ -2012,7 +2012,15 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
             "freq": "12524 H 30000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Bulcrypt",
+            "link": "",
+            "related_to": " Roma vs Frosinone "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD Bulcrypt",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -2020,7 +2028,7 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12673 V 30000 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -2037,7 +2045,7 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
             "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
+            "link": "https://kauppa.telia.fi/kauppa/mtv-katsomo",
             "related_to": " Roma vs Frosinone "
         },
         {
@@ -2091,16 +2099,16 @@
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "12719 V 45000 - 3/4",
-            "encry": "MPEG-4 Irdeto",
+            "freq": "10720 H 30000 - 3/4",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "10720 H 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12719 V 45000 - 3/4",
+            "encry": "MPEG-4 Irdeto",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -2132,7 +2140,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -2148,7 +2156,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -2164,7 +2172,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -2187,15 +2195,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs Frosinone "
@@ -2289,6 +2297,14 @@
             "related_to": " Roma vs Frosinone "
         },
         {
+            "channel": "TVNet Sport Azerbaijan",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "",
+            "related_to": " Roma vs Frosinone "
+        },
+        {
             "channel": "VG+ Sport Norge📺",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000",
@@ -2300,7 +2316,7 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Roma vs Frosinone "
         },
@@ -2462,7 +2478,7 @@
             "channel": "Eleven Sports 1 Polska HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "11488 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
@@ -2542,7 +2558,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
@@ -2550,7 +2566,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
@@ -2597,16 +2613,16 @@
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11823 R 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
@@ -2629,14 +2645,6 @@
         {
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12565 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Monza vs AC Milan "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
             "freq": "12309 H 30000 - 5/6",
             "encry": "HD Conax",
             "link": "",
@@ -2646,7 +2654,15 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
             "freq": "12524 H 30000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Bulcrypt",
+            "link": "",
+            "related_to": " Monza vs AC Milan "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD Bulcrypt",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
@@ -2654,7 +2670,7 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12673 V 30000 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
@@ -2671,7 +2687,7 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
             "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
+            "link": "https://kauppa.telia.fi/kauppa/mtv-katsomo",
             "related_to": " Monza vs AC Milan "
         },
         {
@@ -2733,16 +2749,16 @@
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "12719 V 45000 - 3/4",
-            "encry": "MPEG-4 Irdeto",
+            "freq": "10720 H 30000 - 3/4",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "10720 H 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12719 V 45000 - 3/4",
+            "encry": "MPEG-4 Irdeto",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
@@ -2822,7 +2838,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
@@ -2838,7 +2854,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
@@ -2854,7 +2870,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
@@ -2877,15 +2893,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs AC Milan "
@@ -2990,7 +3006,7 @@
             "channel": "Ziggo Sport 2",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "encry": "MPEG-4 Nagra",
             "link": "",
             "related_to": " Monza vs AC Milan "
         },
@@ -3008,7 +3024,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "12265 V 28000 - 7/8",
-            "encry": "Irdeto",
+            "encry": "Conax",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
@@ -3224,7 +3240,7 @@
             "channel": "LaLiga TV Bar 4",
             "sat": "Astra 1KR 19.2°e",
             "freq": "11686 V 22000 - 5/6",
-            "encry": "Seca",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
@@ -3287,16 +3303,16 @@
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11823 R 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
@@ -3319,14 +3335,6 @@
         {
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12565 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Inter Milan vs Sassuolo "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
             "freq": "12309 H 30000 - 5/6",
             "encry": "HD Conax",
             "link": "",
@@ -3336,7 +3344,15 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
             "freq": "12524 H 30000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Bulcrypt",
+            "link": "",
+            "related_to": " Inter Milan vs Sassuolo "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD Bulcrypt",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
@@ -3344,7 +3360,7 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12673 V 30000 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
@@ -3377,7 +3393,7 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
             "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
+            "link": "https://kauppa.telia.fi/kauppa/mtv-katsomo",
             "related_to": " Inter Milan vs Sassuolo "
         },
         {
@@ -3439,16 +3455,16 @@
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "12719 V 45000 - 3/4",
-            "encry": "MPEG-4 Irdeto",
+            "freq": "10720 H 30000 - 3/4",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "10720 H 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12719 V 45000 - 3/4",
+            "encry": "MPEG-4 Irdeto",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
@@ -3480,7 +3496,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
@@ -3496,7 +3512,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
@@ -3512,7 +3528,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
@@ -3535,15 +3551,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
@@ -3648,7 +3664,7 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Inter Milan vs Sassuolo "
         },
@@ -3666,7 +3682,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "12265 V 28000 - 7/8",
-            "encry": "Irdeto",
+            "encry": "Conax",
             "link": "",
             "related_to": " Como 1907 vs Lecce "
         },
@@ -3698,7 +3714,7 @@
             "channel": "Arena Premium 5 Srbija HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12304 H 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Como 1907 vs Lecce "
         },
@@ -3889,16 +3905,16 @@
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11823 R 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Como 1907 vs Lecce "
         },
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Como 1907 vs Lecce "
         },
@@ -3921,14 +3937,6 @@
         {
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12565 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Como 1907 vs Lecce "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
             "freq": "12309 H 30000 - 5/6",
             "encry": "HD Conax",
             "link": "",
@@ -3938,7 +3946,15 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
             "freq": "12524 H 30000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Bulcrypt",
+            "link": "",
+            "related_to": " Como 1907 vs Lecce "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD Bulcrypt",
             "link": "",
             "related_to": " Como 1907 vs Lecce "
         },
@@ -3946,7 +3962,7 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12673 V 30000 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Como 1907 vs Lecce "
         },
@@ -3963,7 +3979,7 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
             "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
+            "link": "https://kauppa.telia.fi/kauppa/mtv-katsomo",
             "related_to": " Como 1907 vs Lecce "
         },
         {
@@ -3994,7 +4010,7 @@
             "channel": "Prima Sport RO 3 HD",
             "sat": "Hellas Sat 3 39.0°e",
             "freq": "12606 V 30000 - 3/4",
-            "encry": "HD VideoGuard",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Como 1907 vs Lecce "
         },
@@ -4009,16 +4025,16 @@
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "12719 V 45000 - 3/4",
-            "encry": "MPEG-4 Irdeto",
+            "freq": "10720 H 30000 - 3/4",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Como 1907 vs Lecce "
         },
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "10720 H 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12719 V 45000 - 3/4",
+            "encry": "MPEG-4 Irdeto",
             "link": "",
             "related_to": " Como 1907 vs Lecce "
         },
@@ -4162,7 +4178,7 @@
             "channel": "Ziggo Sport 2",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "encry": "MPEG-4 Nagra",
             "link": "",
             "related_to": " Como 1907 vs Lecce "
         },
@@ -4405,7 +4421,7 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
             "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
+            "link": "https://kauppa.telia.fi/kauppa/mtv-katsomo",
             "related_to": " Udinese vs Atalanta "
         },
         {
@@ -4459,16 +4475,8 @@
         {
             "channel": "QazSport HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "10846 H 30000 - 3/4",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Udinese vs Atalanta "
-        },
-        {
-            "channel": "QazSport HD",
-            "sat": "KazSat 3 58.5°e",
             "freq": "10804 H 30000 - 3/4",
-            "encry": "MPEG-4 NDS",
+            "encry": "MPEG-4 Irdeto",
             "link": "",
             "related_to": " Udinese vs Atalanta "
         },
@@ -4476,6 +4484,14 @@
             "channel": "QazSport HD",
             "sat": "KazSat 3 58.5°e",
             "freq": "12657 V 45000 - 3/4",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Udinese vs Atalanta "
+        },
+        {
+            "channel": "QazSport HD",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "10846 H 30000 - 3/4",
             "encry": "HD Irdeto",
             "link": "",
             "related_to": " Udinese vs Atalanta "
@@ -4508,7 +4524,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Udinese vs Atalanta "
         },
@@ -4524,7 +4540,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Udinese vs Atalanta "
         },
@@ -4539,16 +4555,24 @@
         {
             "channel": "SuperSport Football Plus HD",
             "sat": "Intelsat 20 68.5°e",
-            "freq": "11514 H 30000 - 2/3",
-            "encry": "HD Irdeto",
+            "freq": "10970 V 30000 - 5/6",
+            "encry": "Irdeto",
             "link": "",
             "related_to": " Udinese vs Atalanta "
         },
         {
             "channel": "SuperSport Football Plus HD",
             "sat": "Intelsat 20 68.5°e",
-            "freq": "10970 V 30000 - 5/6",
-            "encry": "Irdeto",
+            "freq": "11514 H 30000 - 2/3",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Udinese vs Atalanta "
+        },
+        {
+            "channel": "SuperSport Kickoff HD",
+            "sat": "Intelsat 20 68.5°e",
+            "freq": "11514 H 30000 - 2/3",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Udinese vs Atalanta "
         },
@@ -4557,14 +4581,6 @@
             "sat": "Intelsat 20 68.5°e",
             "freq": "11594 V 27500 - 5/6",
             "encry": "Irdeto",
-            "link": "",
-            "related_to": " Udinese vs Atalanta "
-        },
-        {
-            "channel": "SuperSport Kickoff HD",
-            "sat": "Intelsat 20 68.5°e",
-            "freq": "11514 H 30000 - 2/3",
-            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Udinese vs Atalanta "
         },
@@ -4612,7 +4628,7 @@
             "channel": "TV4 Sportkanalen HD",
             "sat": "Thor 6 0.8°w",
             "freq": "10778 H 25000 - 3/4",
-            "encry": "HD VideoGuard",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Udinese vs Atalanta "
         },
@@ -4814,7 +4830,7 @@
             "channel": "Eleven Sports 1 Polska HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "11488 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
@@ -4893,16 +4909,16 @@
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11823 R 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
@@ -4925,14 +4941,6 @@
         {
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12565 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Parma vs Napoli "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
             "freq": "12309 H 30000 - 5/6",
             "encry": "HD Conax",
             "link": "",
@@ -4942,7 +4950,15 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
             "freq": "12524 H 30000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Bulcrypt",
+            "link": "",
+            "related_to": " Parma vs Napoli "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD Bulcrypt",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
@@ -4950,7 +4966,7 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12673 V 30000 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
@@ -4967,7 +4983,7 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
             "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
+            "link": "https://kauppa.telia.fi/kauppa/mtv-katsomo",
             "related_to": " Parma vs Napoli "
         },
         {
@@ -5029,16 +5045,16 @@
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "12719 V 45000 - 3/4",
-            "encry": "MPEG-4 Irdeto",
+            "freq": "10720 H 30000 - 3/4",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
         {
             "channel": "Q Sport League HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "10720 H 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12719 V 45000 - 3/4",
+            "encry": "MPEG-4 Irdeto",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
@@ -5110,7 +5126,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
@@ -5126,7 +5142,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
@@ -5142,7 +5158,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
@@ -5165,15 +5181,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Parma vs Napoli "
@@ -5278,7 +5294,7 @@
             "channel": "Ziggo Sport 2",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "encry": "MPEG-4 Nagra",
             "link": "",
             "related_to": " Parma vs Napoli "
         },
@@ -5296,7 +5312,7 @@
             "channel": "Arena M3 Premium MKD HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12246 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5312,7 +5328,7 @@
             "channel": "Arena Premium 3 Srbija HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12422 H 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5456,7 +5472,7 @@
             "channel": "Eleven Sports 1 Polska HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "11488 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5496,7 +5512,7 @@
             "channel": "LaLiga TV Bar 4",
             "sat": "Astra 1KR 19.2°e",
             "freq": "11686 V 22000 - 5/6",
-            "encry": "Seca",
+            "encry": "NagraVision",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5520,7 +5536,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5528,7 +5544,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5575,16 +5591,16 @@
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11823 R 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "freq": "11804 L 27500 - 3/4",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
         {
             "channel": "MATCH! Futbol 1 HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11804 L 27500 - 3/4",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "11823 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5599,7 +5615,7 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Yamal 401 90.0°e",
-            "freq": "3786 R 15284 - 3/4",
+            "freq": "4064 R 15282 - 3/4",
             "encry": "MPEG-4 GoSTcrypt",
             "link": "",
             "related_to": " Bologna vs Juventus "
@@ -5615,7 +5631,7 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Yamal 401 90.0°e",
-            "freq": "4064 R 15282 - 3/4",
+            "freq": "3786 R 15284 - 3/4",
             "encry": "MPEG-4 GoSTcrypt",
             "link": "",
             "related_to": " Bologna vs Juventus "
@@ -5624,7 +5640,7 @@
             "channel": "MATCH! Russia HD",
             "sat": "ABS 2A 75.0°e",
             "freq": "11860 V 45000 - 2/3",
-            "encry": "HD DRE-Crypt",
+            "encry": "HD Irdeto",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5639,16 +5655,16 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Express AT2 56.0°e",
-            "freq": "12476 R 27500 - 5/6",
-            "encry": "HD Viaccess",
+            "freq": "12169 R 27500 - 5/6",
+            "encry": "MPEG-4 DreCrypt",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
         {
             "channel": "MATCH! Russia HD",
             "sat": "Express AT2 56.0°e",
-            "freq": "12169 R 27500 - 5/6",
-            "encry": "MPEG-4 DreCrypt",
+            "freq": "12476 R 27500 - 5/6",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5695,16 +5711,16 @@
         {
             "channel": "MATCH! Russia HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "11766 L 27500 - 3/4",
-            "encry": "HD DRE-Crypt",
+            "freq": "12015 R 27500 - 3/4",
+            "encry": "HD Viaccess",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
         {
             "channel": "MATCH! Russia HD",
             "sat": "Eutelsat 36C 35.9°e",
-            "freq": "12015 R 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "freq": "11766 L 27500 - 3/4",
+            "encry": "HD Exset",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5713,14 +5729,6 @@
             "sat": "AzerSpace 2 45.0°e",
             "freq": "12600 V 30000 - 5/6",
             "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Bologna vs Juventus "
-        },
-        {
-            "channel": "MAX Sport 3 Bulgaria HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12565 H 30000 - 5/6",
-            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5736,7 +5744,15 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hellas Sat 3 39.0°e",
             "freq": "12524 H 30000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Bulcrypt",
+            "link": "",
+            "related_to": " Bologna vs Juventus "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD Bulcrypt",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5744,7 +5760,7 @@
             "channel": "MAX Sport 3 Bulgaria HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "12673 V 30000 - 5/6",
-            "encry": "HD Irdeto",
+            "encry": "HD VideoGuard",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5761,7 +5777,7 @@
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
             "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
+            "link": "https://kauppa.telia.fi/kauppa/mtv-katsomo",
             "related_to": " Bologna vs Juventus "
         },
         {
@@ -5831,16 +5847,8 @@
         {
             "channel": "QazSport HD",
             "sat": "KazSat 3 58.5°e",
-            "freq": "10846 H 30000 - 3/4",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Bologna vs Juventus "
-        },
-        {
-            "channel": "QazSport HD",
-            "sat": "KazSat 3 58.5°e",
             "freq": "10804 H 30000 - 3/4",
-            "encry": "MPEG-4 NDS",
+            "encry": "MPEG-4 Irdeto",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5848,6 +5856,14 @@
             "channel": "QazSport HD",
             "sat": "KazSat 3 58.5°e",
             "freq": "12657 V 45000 - 3/4",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Bologna vs Juventus "
+        },
+        {
+            "channel": "QazSport HD",
+            "sat": "KazSat 3 58.5°e",
+            "freq": "10846 H 30000 - 3/4",
             "encry": "HD Irdeto",
             "link": "",
             "related_to": " Bologna vs Juventus "
@@ -5888,7 +5904,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5904,7 +5920,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5920,7 +5936,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -5943,16 +5959,24 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " Bologna vs Juventus "
+        },
+        {
+            "channel": "Sport TV Azerbaijan",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
             "link": "",
             "related_to": " Bologna vs Juventus "
         },
@@ -6096,387 +6120,9 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Bologna vs Juventus "
-        },
-        {
-            "compet": "Italian Serie A - Week 18",
-            "match": " Venezia vs Roma ",
-            "flags": {
-                "team1": "italy",
-                "team2": "italy"
-            },
-            "time": "17:30",
-            "date": "2027-01-05"
-        },
-        {
-            "channel": "Arena M2 Premium MKD HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12246 V 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Arena Premium 1 Slovenija",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Arena Premium 2 Srbija HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12480 V 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Arena Premium 2 Srbija HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12402 V 30000 - 3/4",
-            "encry": "MPEG-4 Conax",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Arena Premium 2 Srbija HD",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "11429 V 28330 - 3/5",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "beIN Sports Australia 3 HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Cytavision Sports 4 HD",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "DAZN Belgium📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.dazn.com/en-BE/",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "DAZN Deutsch",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "DAZN España",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "DAZN France",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "DAZN Great Britain📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.dazn.com/en-GB/signin",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "DAZN Ireland📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://www.dazn.com/en-IE/home",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "DAZN Italia",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Digi Sport 1 Romania HD",
-            "sat": "Thor 5 0.8°w",
-            "freq": "11862 H 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Digi Sport 1 Romania HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Eleven Sports 1 Polska HD",
-            "sat": "Hotbird 13G 13.0°e",
-            "freq": "11488 H 27500 - 3/4",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Fast Sports📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://fasttv.am/live-sports?sport_type=football",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Magenta Hellas Sport 2 HD",
-            "sat": "Hotbird 13F 13.0°e",
-            "freq": "11938 H 30000 - 5/6",
-            "encry": "HD Irdeto",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Magenta Hellas Sport 2 HD",
-            "sat": "Eutelsat 9B 9.0°e",
-            "freq": "12399 H 27500 - 2/3",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Match 4 Hungary HD",
-            "sat": "Thor 7 0.6°w",
-            "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Match 4 Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "MTV Katsomon+📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Paramount+ USA",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Peacock Premium USA",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Prima Sport RO 1 HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12290 V 30000 - 3/4",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Prima Sport RO 1 HD",
-            "sat": "Hellas Sat 3 39.0°e",
-            "freq": "12524 V 30000 - 7/8",
-            "encry": "Viaccess",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Prima Sport RO 1 HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11900 H 28000 - 5/6",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "S Sport+ Streaming",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Sky Go Italy",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Sky Sport 251 Italia HD",
-            "sat": "Hotbird 13F 13.0°e",
-            "freq": "12054 H 29900 - 5/6",
-            "encry": "VideoGuard",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Sky Sport 251 Italia HD",
-            "sat": "Hotbird 13F 13.0°e",
-            "freq": "12418 V 29900 - 3/4",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Sky Sport Calcio HD",
-            "sat": "Hotbird 13F 13.0°e",
-            "freq": "11958 V 27500 - 3/4",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Sky Sport Italia 4K UHD",
-            "sat": "Hotbird 13E 13.0°e",
-            "freq": "11996 V 29900 - 5/6",
-            "encry": "HD VideoGuard",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12012 V 29900 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "11055 V 27500 - 4/3",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Sport TV2 Portugal HD",
-            "sat": "Hispasat 30W-5 30.0°w",
-            "freq": "12246 H 27500 - 3/4",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "TV2 Play Danmark📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://play.tv2.dk/sport",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "TV2 Sport X Dansk HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "10716 H 25000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "TV4 Fotboll HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "10872 V 25000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "TV4 Play Sverige📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "https://www.tv4play.se/sport",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "VG+ Sport Norge📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://www.vgtv.no/live",
-            "related_to": " Venezia vs Roma "
-        },
-        {
-            "channel": "Ziggo Sport 2",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12129 V 29900 - 3/4",
-            "encry": "MPEG-4 Viaccess",
-            "link": "",
-            "related_to": " Venezia vs Roma "
         },
         {
             "compet": "Italian Serie A - Week 18",
@@ -6738,6 +6384,432 @@
         },
         {
             "compet": "Italian Serie A - Week 18",
+            "match": " Venezia vs Roma ",
+            "flags": {
+                "team1": "italy",
+                "team2": "italy"
+            },
+            "time": "17:30",
+            "date": "2027-01-05"
+        },
+        {
+            "channel": "Arena M2 Premium MKD HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12246 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Arena Premium 1 Slovenija",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Arena Premium 2 Srbija HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12480 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Arena Premium 2 Srbija HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12402 V 30000 - 3/4",
+            "encry": "MPEG-4 Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Arena Premium 2 Srbija HD",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11429 V 28330 - 3/5",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "beIN Sports Australia 3 HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Cytavision Sports 4 HD",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "DAZN Belgium📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.dazn.com/en-BE/",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "DAZN Deutsch",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "DAZN España",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "DAZN France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "DAZN Great Britain📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.dazn.com/en-GB/signin",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "DAZN Ireland📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://www.dazn.com/en-IE/home",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "DAZN Italia",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Digi Sport 1 Romania HD",
+            "sat": "Thor 5 0.8°w",
+            "freq": "11862 H 28000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Digi Sport 1 Romania HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11823 H 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Eleven Sports 1 Polska HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "11488 H 27500 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Fast Sports📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://fasttv.am/live-sports?sport_type=football",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Magenta Hellas Sport 2 HD",
+            "sat": "Hotbird 13F 13.0°e",
+            "freq": "11938 H 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Magenta Hellas Sport 2 HD",
+            "sat": "Eutelsat 9B 9.0°e",
+            "freq": "12399 H 27500 - 2/3",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Match 4 Hungary HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12130 H 28000 - 7/8",
+            "encry": "Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Match 4 Hungary HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11823 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "AzerSpace 2 45.0°e",
+            "freq": "12600 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12309 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12524 H 30000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "12673 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "BulgariaSat 1 1.9°e",
+            "freq": "12092 V 30000 - 2/3",
+            "encry": "HD Bulcrypt",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "MTV Katsomon+📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.mtv.fi/urheilu",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Paramount+ USA",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Peacock Premium USA",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Prima Sport RO 1 HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12290 V 30000 - 3/4",
+            "encry": "HD Viaccess",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Prima Sport RO 1 HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12524 V 30000 - 7/8",
+            "encry": "Viaccess",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Prima Sport RO 1 HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11900 H 28000 - 5/6",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "S Sport+ Streaming",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Sky Go Italy",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Sky Sport 251 Italia HD",
+            "sat": "Hotbird 13F 13.0°e",
+            "freq": "12054 H 29900 - 5/6",
+            "encry": "VideoGuard",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Sky Sport 251 Italia HD",
+            "sat": "Hotbird 13F 13.0°e",
+            "freq": "12418 V 29900 - 3/4",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Sky Sport Calcio HD",
+            "sat": "Hotbird 13F 13.0°e",
+            "freq": "11958 V 27500 - 3/4",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Sky Sport Italia 4K UHD",
+            "sat": "Hotbird 13E 13.0°e",
+            "freq": "11996 V 29900 - 5/6",
+            "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12070 H 27500 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12012 V 29900 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11055 V 27500 - 4/3",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12149 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Sport TV2 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12246 H 27500 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "TV2 Play Danmark📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://play.tv2.dk/sport",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "TV2 Sport X Dansk HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "10716 H 25000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "TV4 Fotboll HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "10872 V 25000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "TV4 Play Sverige📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "https://www.tv4play.se/sport",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "VG+ Sport Norge📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://www.vgtv.no/live",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "channel": "Ziggo Sport 2",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12129 V 29900 - 3/4",
+            "encry": "MPEG-4 Nagra",
+            "link": "",
+            "related_to": " Venezia vs Roma "
+        },
+        {
+            "compet": "Italian Serie A - Week 18",
             "match": " AC Milan vs Fiorentina ",
             "flags": {
                 "team1": "italy",
@@ -6750,7 +6822,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "12265 V 28000 - 7/8",
-            "encry": "Irdeto",
+            "encry": "Conax",
             "link": "",
             "related_to": " AC Milan vs Fiorentina "
         },
@@ -6886,7 +6958,7 @@
             "channel": "Eleven Sports 1 Polska HD",
             "sat": "Hotbird 13G 13.0°e",
             "freq": "11488 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " AC Milan vs Fiorentina "
         },
@@ -6919,6 +6991,54 @@
             "sat": "Eutelsat 9B 9.0°e",
             "freq": "12284 H 27500 - 2/3",
             "encry": "HD VideoGuard",
+            "link": "",
+            "related_to": " AC Milan vs Fiorentina "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "AzerSpace 2 45.0°e",
+            "freq": "12600 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " AC Milan vs Fiorentina "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " AC Milan vs Fiorentina "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12309 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " AC Milan vs Fiorentina "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12524 H 30000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " AC Milan vs Fiorentina "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "12673 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " AC Milan vs Fiorentina "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "BulgariaSat 1 1.9°e",
+            "freq": "12092 V 30000 - 2/3",
+            "encry": "HD Bulcrypt",
             "link": "",
             "related_to": " AC Milan vs Fiorentina "
         },
@@ -7022,7 +7142,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " AC Milan vs Fiorentina "
         },
@@ -7046,7 +7166,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " AC Milan vs Fiorentina "
         },
@@ -7062,7 +7182,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " AC Milan vs Fiorentina "
         },
@@ -7085,15 +7205,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " AC Milan vs Fiorentina "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " AC Milan vs Fiorentina "
@@ -7150,7 +7270,7 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " AC Milan vs Fiorentina "
         },
@@ -7176,7 +7296,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "12265 V 28000 - 7/8",
-            "encry": "Irdeto",
+            "encry": "Conax",
             "link": "",
             "related_to": " Juventus vs Torino "
         },
@@ -7192,7 +7312,7 @@
             "channel": "Arena Premium 1 Srbija HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12402 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Juventus vs Torino "
         },
@@ -7365,6 +7485,54 @@
             "related_to": " Juventus vs Torino "
         },
         {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "AzerSpace 2 45.0°e",
+            "freq": "12600 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Juventus vs Torino "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Juventus vs Torino "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12309 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Juventus vs Torino "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12524 H 30000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Juventus vs Torino "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "12673 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Juventus vs Torino "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "BulgariaSat 1 1.9°e",
+            "freq": "12092 V 30000 - 2/3",
+            "encry": "HD Bulcrypt",
+            "link": "",
+            "related_to": " Juventus vs Torino "
+        },
+        {
             "channel": "MTV Katsomon+📺",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
@@ -7416,7 +7584,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Juventus vs Torino "
         },
@@ -7440,7 +7608,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Juventus vs Torino "
         },
@@ -7456,7 +7624,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Juventus vs Torino "
         },
@@ -7479,15 +7647,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Juventus vs Torino "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Juventus vs Torino "
@@ -7600,7 +7768,7 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Juventus vs Torino "
         },
@@ -7618,7 +7786,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 5 0.8°w",
             "freq": "12265 V 28000 - 7/8",
-            "encry": "Irdeto",
+            "encry": "Conax",
             "link": "",
             "related_to": " Frosinone vs Bologna "
         },
@@ -7634,7 +7802,7 @@
             "channel": "Arena Premium 1 Srbija HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12402 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Frosinone vs Bologna "
         },
@@ -7751,6 +7919,54 @@
             "related_to": " Frosinone vs Bologna "
         },
         {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "AzerSpace 2 45.0°e",
+            "freq": "12600 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Frosinone vs Bologna "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Frosinone vs Bologna "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12309 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Frosinone vs Bologna "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12524 H 30000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Frosinone vs Bologna "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "12673 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Frosinone vs Bologna "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "BulgariaSat 1 1.9°e",
+            "freq": "12092 V 30000 - 2/3",
+            "encry": "HD Bulcrypt",
+            "link": "",
+            "related_to": " Frosinone vs Bologna "
+        },
+        {
             "channel": "MTV Katsomon+📺",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
@@ -7842,7 +8058,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Frosinone vs Bologna "
         },
@@ -7866,7 +8082,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Frosinone vs Bologna "
         },
@@ -7882,7 +8098,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Frosinone vs Bologna "
         },
@@ -7905,15 +8121,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Frosinone vs Bologna "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Frosinone vs Bologna "
@@ -7962,7 +8178,7 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Frosinone vs Bologna "
         },
@@ -8204,7 +8420,7 @@
             "channel": "TV4 Sport Live 4 HD",
             "sat": "Thor 6 0.8°w",
             "freq": "10778 H 25000 - 3/4",
-            "encry": "HD VideoGuard",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Lecce vs Parma "
         },
@@ -8238,7 +8454,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11804 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Como 1907 "
         },
@@ -8419,6 +8635,54 @@
             "related_to": " Atalanta vs Como 1907 "
         },
         {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "AzerSpace 2 45.0°e",
+            "freq": "12600 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Atalanta vs Como 1907 "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Atalanta vs Como 1907 "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12309 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Atalanta vs Como 1907 "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12524 H 30000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Atalanta vs Como 1907 "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "12673 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Atalanta vs Como 1907 "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "BulgariaSat 1 1.9°e",
+            "freq": "12092 V 30000 - 2/3",
+            "encry": "HD Bulcrypt",
+            "link": "",
+            "related_to": " Atalanta vs Como 1907 "
+        },
+        {
             "channel": "MTV Katsomon+📺",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
@@ -8470,7 +8734,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Como 1907 "
         },
@@ -8494,7 +8758,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Como 1907 "
         },
@@ -8510,7 +8774,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Como 1907 "
         },
@@ -8533,15 +8797,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Como 1907 "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Como 1907 "
@@ -8646,7 +8910,7 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Atalanta vs Como 1907 "
         },
@@ -8672,7 +8936,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11804 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Lazio vs Inter Milan "
         },
@@ -8845,6 +9109,54 @@
             "related_to": " Lazio vs Inter Milan "
         },
         {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "AzerSpace 2 45.0°e",
+            "freq": "12600 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Lazio vs Inter Milan "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12565 H 30000 - 5/6",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Lazio vs Inter Milan "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12309 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Lazio vs Inter Milan "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hellas Sat 3 39.0°e",
+            "freq": "12524 H 30000 - 7/8",
+            "encry": "NagraVision",
+            "link": "",
+            "related_to": " Lazio vs Inter Milan "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "Hotbird 13G 13.0°e",
+            "freq": "12673 V 30000 - 5/6",
+            "encry": "HD Irdeto",
+            "link": "",
+            "related_to": " Lazio vs Inter Milan "
+        },
+        {
+            "channel": "MAX Sport 3 Bulgaria HD",
+            "sat": "BulgariaSat 1 1.9°e",
+            "freq": "12092 V 30000 - 2/3",
+            "encry": "HD Bulcrypt",
+            "link": "",
+            "related_to": " Lazio vs Inter Milan "
+        },
+        {
             "channel": "MTV Katsomon+📺",
             "sat": "* IPTV/Stream 0.0°",
             "freq": "0000 0",
@@ -8896,7 +9208,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Lazio vs Inter Milan "
         },
@@ -8920,7 +9232,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Lazio vs Inter Milan "
         },
@@ -8936,7 +9248,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Lazio vs Inter Milan "
         },
@@ -8959,15 +9271,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Lazio vs Inter Milan "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Lazio vs Inter Milan "
@@ -9024,7 +9336,7 @@
             "channel": "Ziggo Sport 1 HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Lazio vs Inter Milan "
         },
@@ -9050,7 +9362,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11804 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sassuolo vs Udinese "
         },
@@ -9226,7 +9538,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sassuolo vs Udinese "
         },
@@ -9250,7 +9562,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sassuolo vs Udinese "
         },
@@ -9266,7 +9578,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sassuolo vs Udinese "
         },
@@ -9289,15 +9601,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sassuolo vs Udinese "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Sassuolo vs Udinese "
@@ -9346,7 +9658,7 @@
             "channel": "Ziggo Sport 2",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "encry": "MPEG-4 Nagra",
             "link": "",
             "related_to": " Sassuolo vs Udinese "
         },
@@ -9372,7 +9684,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11804 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Napoli vs Cagliari "
         },
@@ -9548,7 +9860,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Napoli vs Cagliari "
         },
@@ -9572,7 +9884,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Napoli vs Cagliari "
         },
@@ -9588,7 +9900,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Napoli vs Cagliari "
         },
@@ -9611,15 +9923,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Napoli vs Cagliari "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Napoli vs Cagliari "
@@ -9668,7 +9980,7 @@
             "channel": "Ziggo Sport 2",
             "sat": "Astra 3C 23.5°e",
             "freq": "12129 V 29900 - 3/4",
-            "encry": "MPEG-4 Viaccess",
+            "encry": "MPEG-4 Nagra",
             "link": "",
             "related_to": " Napoli vs Cagliari "
         },
@@ -9766,7 +10078,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Monza vs Frosinone "
         },
@@ -9774,7 +10086,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs Frosinone "
         },
@@ -9806,7 +10118,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs Frosinone "
         },
@@ -9830,7 +10142,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs Frosinone "
         },
@@ -9846,7 +10158,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs Frosinone "
         },
@@ -9869,15 +10181,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs Frosinone "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Monza vs Frosinone "
@@ -9929,6 +10241,14 @@
             "sat": "Eutelsat 16A 16.0°e",
             "freq": "11678 H 30000 - 3/4",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " Roma vs AC Milan "
+        },
+        {
+            "channel": "DAZN 1 Belgium",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
             "link": "",
             "related_to": " Roma vs AC Milan "
         },
@@ -10008,7 +10328,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Roma vs AC Milan "
         },
@@ -10016,7 +10336,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs AC Milan "
         },
@@ -10048,7 +10368,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs AC Milan "
         },
@@ -10072,7 +10392,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs AC Milan "
         },
@@ -10088,7 +10408,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs AC Milan "
         },
@@ -10111,15 +10431,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs AC Milan "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Roma vs AC Milan "
@@ -10258,7 +10578,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Bologna vs Genoa "
         },
@@ -10266,7 +10586,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Genoa "
         },
@@ -10338,7 +10658,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Genoa "
         },
@@ -10362,7 +10682,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Genoa "
         },
@@ -10378,7 +10698,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Genoa "
         },
@@ -10401,15 +10721,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Genoa "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Bologna vs Genoa "
@@ -10548,7 +10868,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Como 1907 vs Lazio "
         },
@@ -10556,7 +10876,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Como 1907 vs Lazio "
         },
@@ -10588,7 +10908,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Como 1907 vs Lazio "
         },
@@ -10612,7 +10932,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Como 1907 vs Lazio "
         },
@@ -10628,7 +10948,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Como 1907 vs Lazio "
         },
@@ -10651,16 +10971,24 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Como 1907 vs Lazio "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " Como 1907 vs Lazio "
+        },
+        {
+            "channel": "Sport TV3 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12246 H 27500 - 3/4",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Como 1907 vs Lazio "
         },
@@ -10687,6 +11015,192 @@
             "encry": "",
             "link": "https://www.vgtv.no/live",
             "related_to": " Como 1907 vs Lazio "
+        },
+        {
+            "compet": "Italian Serie A - Week 19",
+            "match": " Fiorentina vs Lecce ",
+            "flags": {
+                "team1": "italy",
+                "team2": "italy"
+            },
+            "time": "14:00",
+            "date": "2027-01-10"
+        },
+        {
+            "channel": "DAZN Belgium📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.dazn.com/en-BE/",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "DAZN Deutsch",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "DAZN España",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "DAZN France",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "DAZN Great Britain📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.dazn.com/en-GB/signin",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "DAZN Ireland📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://www.dazn.com/en-IE/home",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "DAZN Italia",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "Fast Sports📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://fasttv.am/live-sports?sport_type=football",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "Match 4 Hungary HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12130 H 28000 - 7/8",
+            "encry": "Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "Match 4 Hungary HD",
+            "sat": "Thor 6 0.8°w",
+            "freq": "11823 H 30000 - 5/6",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "MTV Katsomon+📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000 0",
+            "encry": "",
+            "link": "https://www.mtv.fi/urheilu",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "Paramount+ USA",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "Peacock Premium USA",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12070 H 27500 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Astra 3C 23.5°e",
+            "freq": "12012 V 29900 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Eutelsat 16A 16.0°e",
+            "freq": "11055 V 27500 - 4/3",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "Sport 1 Czechia HD",
+            "sat": "Thor 7 0.6°w",
+            "freq": "12149 V 30000 - 3/4",
+            "encry": "HD Conax",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "Sport TV5 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12360 H 27500 - 3/4",
+            "encry": "HD NagraVision",
+            "link": "",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "TV2 Play Danmark📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://play.tv2.dk/sport",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "TV4 Play Sverige📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "LiveOnSat.com",
+            "link": "https://www.tv4play.se/sport",
+            "related_to": " Fiorentina vs Lecce "
+        },
+        {
+            "channel": "VG+ Sport Norge📺",
+            "sat": "* IPTV/Stream 0.0°",
+            "freq": "0000",
+            "encry": "",
+            "link": "https://www.vgtv.no/live",
+            "related_to": " Fiorentina vs Lecce "
         },
         {
             "compet": "Italian Serie A - Week 19",
@@ -10817,184 +11331,6 @@
             "encry": "",
             "link": "https://www.vgtv.no/live",
             "related_to": " Parma vs Venezia "
-        },
-        {
-            "compet": "Italian Serie A - Week 19",
-            "match": " Fiorentina vs Lecce ",
-            "flags": {
-                "team1": "italy",
-                "team2": "italy"
-            },
-            "time": "14:00",
-            "date": "2027-01-10"
-        },
-        {
-            "channel": "DAZN Belgium📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.dazn.com/en-BE/",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "DAZN Deutsch",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "DAZN España",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "DAZN France",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "DAZN Great Britain📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.dazn.com/en-GB/signin",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "DAZN Ireland📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://www.dazn.com/en-IE/home",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "DAZN Italia",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "Fast Sports📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://fasttv.am/live-sports?sport_type=football",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "Match 4 Hungary HD",
-            "sat": "Thor 7 0.6°w",
-            "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "Match 4 Hungary HD",
-            "sat": "Thor 6 0.8°w",
-            "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "MTV Katsomon+📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000 0",
-            "encry": "",
-            "link": "https://www.mtv.fi/urheilu",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "Paramount+ USA",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "Peacock Premium USA",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Astra 3C 23.5°e",
-            "freq": "12012 V 29900 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Eutelsat 16A 16.0°e",
-            "freq": "11055 V 27500 - 4/3",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "Sport 1 Czechia HD",
-            "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Conax",
-            "link": "",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "TV2 Play Danmark📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://play.tv2.dk/sport",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "TV4 Play Sverige📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "LiveOnSat.com",
-            "link": "https://www.tv4play.se/sport",
-            "related_to": " Fiorentina vs Lecce "
-        },
-        {
-            "channel": "VG+ Sport Norge📺",
-            "sat": "* IPTV/Stream 0.0°",
-            "freq": "0000",
-            "encry": "",
-            "link": "https://www.vgtv.no/live",
-            "related_to": " Fiorentina vs Lecce "
         },
         {
             "compet": "Italian Serie A - Week 19",
@@ -11146,7 +11482,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Torino vs Atalanta "
         },
@@ -11170,7 +11506,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Torino vs Atalanta "
         },
@@ -11179,6 +11515,14 @@
             "sat": "Thor 7 0.6°w",
             "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " Torino vs Atalanta "
+        },
+        {
+            "channel": "Sport TV6 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12360 H 27500 - 3/4",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Torino vs Atalanta "
         },
@@ -11308,7 +11652,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Inter Milan vs Juventus "
         },
@@ -11316,7 +11660,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Inter Milan vs Juventus "
         },
@@ -11348,7 +11692,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Inter Milan vs Juventus "
         },
@@ -11372,7 +11716,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Inter Milan vs Juventus "
         },
@@ -11388,7 +11732,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Inter Milan vs Juventus "
         },
@@ -11411,16 +11755,24 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Inter Milan vs Juventus "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
+            "link": "",
+            "related_to": " Inter Milan vs Juventus "
+        },
+        {
+            "channel": "Sport TV3 Portugal HD",
+            "sat": "Hispasat 30W-5 30.0°w",
+            "freq": "12246 H 27500 - 3/4",
+            "encry": "HD NagraVision",
             "link": "",
             "related_to": " Inter Milan vs Juventus "
         },
@@ -11590,7 +11942,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Cagliari vs Sassuolo "
         },
@@ -11598,7 +11950,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Cagliari vs Sassuolo "
         },
@@ -11630,7 +11982,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Cagliari vs Sassuolo "
         },
@@ -11654,7 +12006,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Cagliari vs Sassuolo "
         },
@@ -11670,7 +12022,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Cagliari vs Sassuolo "
         },
@@ -11693,15 +12045,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Cagliari vs Sassuolo "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Cagliari vs Sassuolo "
@@ -11752,7 +12104,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11804 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Udinese vs Napoli "
         },
@@ -11920,7 +12272,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Udinese vs Napoli "
         },
@@ -11944,7 +12296,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Udinese vs Napoli "
         },
@@ -11960,7 +12312,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Udinese vs Napoli "
         },
@@ -11983,15 +12335,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Udinese vs Napoli "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Udinese vs Napoli "
@@ -12050,7 +12402,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Parma vs Inter Milan "
         },
@@ -12058,7 +12410,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Parma vs Inter Milan "
         },
@@ -12066,7 +12418,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Parma vs Inter Milan "
         },
@@ -12090,7 +12442,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Parma vs Inter Milan "
         },
@@ -12124,7 +12476,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Atalanta vs Roma "
         },
@@ -12132,7 +12484,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Roma "
         },
@@ -12140,7 +12492,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12070 H 27500 - 3/4",
-            "encry": "HD Viaccess",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Roma "
         },
@@ -12164,7 +12516,7 @@
             "channel": "Sport 1 Czechia HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12111 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Roma "
         },
@@ -12180,7 +12532,7 @@
             "channel": "Sport 1 Slovakia HD",
             "sat": "Astra 3C 23.5°e",
             "freq": "12012 V 29900 - 3/4",
-            "encry": "HD CryptoWorks",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Roma "
         },
@@ -12203,15 +12555,15 @@
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12149 V 30000 - 3/4",
-            "encry": "HD Irdeto",
+            "freq": "12111 V 30000 - 3/4",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Roma "
         },
         {
             "channel": "Sport 1 Slovakia HD",
             "sat": "Thor 7 0.6°w",
-            "freq": "12111 V 30000 - 3/4",
+            "freq": "12149 V 30000 - 3/4",
             "encry": "HD Conax",
             "link": "",
             "related_to": " Atalanta vs Roma "
@@ -12256,7 +12608,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Lazio vs Bologna "
         },
@@ -12264,7 +12616,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Lazio vs Bologna "
         },
@@ -12290,7 +12642,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Napoli vs Fiorentina "
         },
@@ -12298,7 +12650,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Napoli vs Fiorentina "
         },
@@ -12324,7 +12676,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Lecce vs Udinese "
         },
@@ -12332,7 +12684,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Lecce vs Udinese "
         },
@@ -12358,7 +12710,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Sassuolo vs Monza "
         },
@@ -12366,7 +12718,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Sassuolo vs Monza "
         },
@@ -12410,7 +12762,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 7 0.6°w",
             "freq": "12130 H 28000 - 7/8",
-            "encry": "NagraVision",
+            "encry": "Conax",
             "link": "",
             "related_to": " Juventus vs Genoa "
         },
@@ -12418,7 +12770,7 @@
             "channel": "Match 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11823 H 30000 - 5/6",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Juventus vs Genoa "
         },
@@ -12444,7 +12796,7 @@
             "channel": "Arena 4 Hungary HD",
             "sat": "Thor 6 0.8°w",
             "freq": "11804 V 30000 - 3/4",
-            "encry": "HD NagraVision",
+            "encry": "HD Conax",
             "link": "",
             "related_to": " Venezia vs Frosinone "
         },
